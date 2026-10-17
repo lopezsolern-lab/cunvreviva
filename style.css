@@ -128,6 +128,42 @@ input, textarea, select { font-family: var(--font); }
   letter-spacing: -0.01em;
 }
 .nav__logo svg { color: var(--accent); }
+
+/* ============================
+   LOGO — animated orbiting sphere
+   ============================ */
+.logo-icon { overflow: visible; }
+.logo-icon__ring {
+  transform-box: view-box;
+  transform-origin: 32px 32px;
+}
+.logo-icon__ring--a { animation: logoOrbitA 8s linear infinite; }
+.logo-icon__ring--b { animation: logoOrbitB 13s linear infinite; }
+@keyframes logoOrbitA { to { transform: rotate(360deg); } }
+@keyframes logoOrbitB { to { transform: rotate(-360deg); } }
+.logo-icon__glow {
+  transform-box: view-box;
+  transform-origin: 32px 32px;
+  animation: logoPulse 3.2s ease-in-out infinite;
+}
+@keyframes logoPulse {
+  0%, 100% { opacity: .45; transform: scale(1); }
+  50%      { opacity: .75; transform: scale(1.12); }
+}
+.logo-icon__ridge { animation: logoFlicker 3.6s ease-in-out infinite; }
+@keyframes logoFlicker {
+  0%, 100% { opacity: .5; }
+  50%      { opacity: 1; }
+}
+.logo-icon__trail {
+  stroke-dasharray: 3 2.5;
+  animation: logoTrailFlow 2.4s linear infinite;
+}
+@keyframes logoTrailFlow { to { stroke-dashoffset: -11; } }
+@media (prefers-reduced-motion: reduce) {
+  .logo-icon__ring, .logo-icon__glow, .logo-icon__ridge, .logo-icon__trail { animation: none; }
+}
+
 .nav__links {
   display: flex;
   align-items: center;
@@ -1297,6 +1333,113 @@ input, textarea, select { font-family: var(--font); }
   box-shadow: 0 24px 80px rgba(0,0,0,.8);
   outline: none;
   background: #000;
+}
+
+/* ============================
+   ACTIVITY OPTIONS MODAL
+   (opened from a service card's "Más información" button)
+   ============================ */
+.zone-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.zone-card {
+  background: var(--bg-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: left;
+  transition: border-color .2s ease, transform .2s ease, background .2s ease;
+}
+.zone-card:hover {
+  border-color: var(--accent);
+  background: var(--bg-3);
+  transform: translateY(-2px);
+}
+.zone-card h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  margin-bottom: 8px;
+}
+.zone-card p {
+  color: var(--text-muted);
+  font-size: .88rem;
+  line-height: 1.6;
+}
+.activity-modal__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+  transition: color .2s ease;
+}
+.activity-modal__back:hover { color: var(--accent); }
+@media (max-width: 600px) {
+  .zone-grid { grid-template-columns: 1fr; }
+}
+.activity-modal__intro {
+  font-size: .95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 640px;
+}
+.activity-modal__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.activity-option {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color .2s ease, transform .2s ease;
+}
+.activity-option:hover {
+  border-color: rgba(245,166,35,.35);
+  transform: translateY(-2px);
+}
+.activity-option__body h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  margin-bottom: 6px;
+}
+.activity-option__body p {
+  color: var(--text-muted);
+  font-size: .88rem;
+  line-height: 1.6;
+}
+.activity-option__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 10px;
+}
+.activity-option__meta li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .8rem;
+  color: var(--text-muted);
+}
+.activity-option__meta li svg { color: var(--accent); flex-shrink: 0; }
+.activity-option__pick {
+  align-self: flex-start;
+  padding: 10px 20px;
+  font-size: .85rem;
+}
+@media (max-width: 600px) {
+  .activity-modal__grid { grid-template-columns: 1fr; }
 }
 
 /* ── Gallery items clickable hover ── */

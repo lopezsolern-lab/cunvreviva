@@ -18,7 +18,7 @@
     var translations = window.TRANSLATIONS || {};
     var tr = translations[lang] || translations['es'] || {};
     var business = config.business;
-    var guide    = config.guide;
+    var team     = config.team;
     var stats    = config.stats;
 
     // ── html lang attr ───────────────────────────────────────────────────
@@ -60,7 +60,7 @@
     document.querySelectorAll('[data-field="business.name"]').forEach(function(el) {
       el.textContent = business.name;
     });
-    var eyebrow = get(tr, 'hero', 'eyebrow') || 'Guía de Aventura';
+    var eyebrow = get(tr, 'hero', 'eyebrow') || 'Guías de Aventura';
     document.title = business.name + ' — ' + eyebrow;
 
     // ── Hero ─────────────────────────────────────────────────────────────
@@ -113,13 +113,13 @@
 
         var formPeople = get(tr, 'form', 'people');
         var personaStr = formPeople ? formPeople.toLowerCase().replace('n.º de ', '') : 'persona';
-        var noPriceLabel = get(tr, 'serviceBtn', 'noPrice') || 'Solicitar info';
-        var priceLabel   = get(tr, 'serviceBtn', 'price')   || 'Reservar';
+        var noPriceLabel  = get(tr, 'serviceBtn', 'noPrice') || 'Solicitar info';
+        var moreInfoLabel = get(tr, 'serviceBtn', 'info')    || 'Más información';
 
         var priceHtml = s.price
           ? 'Desde <strong>' + s.price + '€</strong> / ' + personaStr
           : '<strong>' + noPriceLabel + '</strong>';
-        var btnLabel = s.price ? priceLabel : noPriceLabel;
+        var btnLabel = moreInfoLabel;
         var btnClass = s.featured ? 'btn--primary' : 'btn--outline';
 
         return '<div class="service-card ' + (s.featured ? 'service-card--featured' : '') + ' reveal visible">' +
@@ -140,7 +140,7 @@
               '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M16 8V6a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><circle cx="12" cy="14" r="2"/></svg>' +
               ' Ver fotos' +
             '</button>' +
-            '<a href="#contacto" class="btn ' + btnClass + '">' + btnLabel + '</a>' +
+            '<button type="button" class="btn ' + btnClass + ' service-card__book-btn" data-id="' + s.id + '">' + btnLabel + '</button>' +
           '</div>' +
         '</div>';
       }).join('');
@@ -160,28 +160,91 @@
           if (window.__openPhotoModal) window.__openPhotoModal(title2, description2, photos);
         });
       });
+
+      // Wire up "Más información" buttons — open the activity's own menu.
+      // Activities offered in both zones ask "Pirineos or Picos de Europa?"
+      // first; single-zone activities (named packages) go straight to their list.
+      grid.querySelectorAll('.service-card__book-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var id  = btn.dataset.id;
+          var idx = config.services.map(function(x) { return x.id; }).indexOf(id);
+          var svc = config.services[idx];
+          var lang3 = window.currentLang || 'es';
+          var tr3 = (window.TRANSLATIONS && window.TRANSLATIONS[lang3]) || {};
+          var t3 = tr3.services || [];
+          var st3 = t3.filter(function(x) { return x.id === id; })[0] || {};
+          var title3       = st3.title       || svc.title;
+          var description3 = st3.description || svc.description;
+          var zones3       = st3.zones       || svc.zones;
+          var options3     = st3.options     || svc.options || [];
+          // The #servicio <select> options are a separate (slightly differently
+          // worded) list kept in the same order as config.services — use that
+          // exact label so the right option gets pre-selected in the form.
+          var selectLabel = (tr3.serviceOptions && tr3.serviceOptions[idx]) || title3;
+          var pickLabel   = get(tr3, 'serviceBtn', 'pick') || 'Elegir esta opción';
+
+          if (zones3) {
+            var zoneInfo   = tr3.zones || config.zoneInfo;
+            var zonePrompt = get(tr3, 'activityModal', 'zonePrompt') || '¿A qué zona quieres ir?';
+            var zoneBack   = get(tr3, 'activityModal', 'zoneBack')   || 'Volver';
+            var zoneOrder  = ['pirineos', 'picos'];
+
+            var zoneCardsHtml = zoneOrder.map(function(z) {
+              var zi = zoneInfo[z] || config.zoneInfo[z];
+              return '<button type="button" class="zone-card" data-zone="' + z + '">' +
+                '<h4>' + zi.title + '</h4><p>' + zi.desc + '</p>' +
+              '</button>';
+            }).join('');
+
+            var stepsHtml = zoneOrder.map(function(z) {
+              var zi = zoneInfo[z] || config.zoneInfo[z];
+              return '<div class="activity-modal__step activity-modal__step--options" data-step="options" data-zone="' + z + '" hidden>' +
+                '<button type="button" class="activity-modal__back">&larr; ' + zoneBack + '</button>' +
+                '<div class="activity-modal__grid">' + optionsGridHtml(zones3[z] || [], pickLabel, selectLabel, zi.title) + '</div>' +
+              '</div>';
+            }).join('');
+
+            var bodyHtml = '<div class="activity-modal__step activity-modal__step--zones" data-step="zones">' +
+                '<p class="activity-modal__intro">' + zonePrompt + '</p>' +
+                '<div class="zone-grid">' + zoneCardsHtml + '</div>' +
+              '</div>' + stepsHtml;
+
+            if (window.__openActivityModal) window.__openActivityModal(title3, description3, bodyHtml);
+            return;
+          }
+
+          if (!options3.length) {
+            if (window.__scrollToContact) window.__scrollToContact();
+            return;
+          }
+
+          var introText = get(tr3, 'activityModal', 'intro') || '';
+          var bodyHtml2 = '<div class="activity-modal__step" data-step="options">' +
+              (introText ? '<p class="activity-modal__intro">' + introText + '</p>' : '') +
+              '<div class="activity-modal__grid">' + optionsGridHtml(options3, pickLabel, selectLabel, null) + '</div>' +
+            '</div>';
+          if (window.__openActivityModal) window.__openActivityModal(title3, description3, bodyHtml2);
+        });
+      });
     }
 
     // ── Feature banner (handled by data-i18n) ───────────────────────────
 
-    // ── About ────────────────────────────────────────────────────────────
-    document.querySelectorAll('[data-field="guide.name"]').forEach(function(el) {
-      el.textContent = guide.name;
-    });
-    var bio1el = document.querySelector('[data-field="guide.bio1"]');
-    if (bio1el) bio1el.textContent = tr.bio1 || guide.bio1;
-    var bio2el = document.querySelector('[data-field="guide.bio2"]');
-    if (bio2el) bio2el.textContent = tr.bio2 || guide.bio2;
-    var guidePic = document.querySelector('.about__img > img');
-    if (guidePic) guidePic.src = guide.photo;
+    // ── About (team) ─────────────────────────────────────────────────────
+    var bio1el = document.querySelector('[data-field="team.bio1"]');
+    if (bio1el) bio1el.textContent = tr.bio1 || team.bio1;
+    var bio2el = document.querySelector('[data-field="team.bio2"]');
+    if (bio2el) bio2el.textContent = tr.bio2 || team.bio2;
+    var teamPic = document.querySelector('.about__img > img');
+    if (teamPic) teamPic.src = team.photo;
     var tagsEl = document.querySelector('.about__tags');
     if (tagsEl) {
-      var certs = tr.certifications || guide.certifications;
+      var certs = tr.certifications || team.certifications;
       tagsEl.innerHTML = certs.map(function(c) { return '<span>' + c + '</span>'; }).join('');
     }
     var footerDesc = document.querySelector('[data-field="footer.desc"]');
-    var certLabel = tr.certLabel || 'Guía certificado';
-    if (footerDesc) footerDesc.innerHTML = certLabel + '.<br/>' + business.location;
+    var footerTagline = tr.footerTagline || 'Guías de aventura certificados';
+    if (footerDesc) footerDesc.innerHTML = footerTagline + '.<br/>' + business.location;
 
     // ── Testimonials ─────────────────────────────────────────────────────
     var testGrid = document.querySelector('.testimonials__grid');
@@ -269,5 +332,23 @@
   }
   function iconCalendar() {
     return '<svg viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M8 5v3l2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" fill="none"/></svg>';
+  }
+
+  // ── Activity-option cards (used inside the "Más información" modal) ───────
+  function optionsGridHtml(opts, pickLabel, selectLabel, zoneLabel) {
+    var zoneAttr = zoneLabel ? ' data-zone-label="' + zoneLabel + '"' : '';
+    return opts.map(function(o) {
+      return '<div class="activity-option">' +
+        '<div class="activity-option__body">' +
+          '<h4>' + o.title + '</h4>' +
+          '<p>' + o.desc + '</p>' +
+          '<ul class="activity-option__meta">' +
+            '<li>' + iconClock() + ' ' + o.duration + '</li>' +
+            '<li>' + iconStar() + ' ' + o.level + '</li>' +
+          '</ul>' +
+        '</div>' +
+        '<button type="button" class="btn btn--primary activity-option__pick" data-service="' + selectLabel + '" data-option="' + o.title + '"' + zoneAttr + '>' + pickLabel + '</button>' +
+      '</div>';
+    }).join('');
   }
 })();

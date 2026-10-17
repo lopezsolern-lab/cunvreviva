@@ -1,5 +1,5 @@
 {
-  "name": "cumbre-viva-web",
+  "name": "astravia-web",
   "version": "1.0.0",
   "description": "Web de guía de montaña con editor por chat",
   "main": "server.js",

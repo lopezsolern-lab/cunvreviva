@@ -1,20 +1,19 @@
 window.SITE_CONFIG = {
   "business": {
-    "name": "Cumbre Viva",
+    "name": "ASTRAVIA",
     "tagline": "La aventura\nte está\nesperando.",
     "subtitle": "Barranquismo, escalada y trekking en los Pirineos y Sierra de Guara.\nSeguridad, pasión y naturaleza en estado puro.",
-    "eyebrow": "Guía de Aventura Certificado",
-    "email": "hola@cumbreviva.es",
+    "eyebrow": "Guías de Aventura Certificados",
+    "email": "hola@astravia.es",
     "phone": "+34 600 000 000",
-    "instagram": "@cumbreviva",
+    "instagram": "@astravia",
     "location": "Pirineos · Sierra de Guara · Picos de Europa",
     "accentColor": "#f5a623"
   },
-  "guide": {
-    "name": "Nano (V. Lopez)",
+  "team": {
     "photo": "photos/guide-profile.JPG",
-    "bio1": "Llevo más de 10 años explorando barrancos, paredes de roca y senderos de montaña en los Pirineos, la Sierra de Guara y los Picos de Europa. El barranquismo, la escalada y el trekking no son solo mi trabajo — son mi forma de entender la naturaleza y de compartirla con quien se acerca a ella por primera vez.",
-    "bio2": "Guía certificado especializado en barranquismo técnico y deportivo, escalada en roca y senderismo de montaña. He guiado cientos de descensos en los barrancos más espectaculares de la Sierra de Guara — incluyendo el Mascún, Añisclo y Gorgol — y he recorrido los grandes senderos del Pirineo y los Picos de Europa con grupos de todos los niveles.",
+    "bio1": "Somos un equipo de guías certificados con más de 10 años de experiencia explorando barrancos, paredes de roca y senderos de montaña en los Pirineos, la Sierra de Guara y los Picos de Europa. El barranquismo, la escalada y el trekking no son solo nuestro trabajo — son nuestra forma de entender la naturaleza y de compartirla con quien se acerca a ella por primera vez.",
+    "bio2": "Guías certificados especializados en barranquismo técnico y deportivo, escalada en roca y senderismo de montaña. Hemos guiado cientos de descensos en los barrancos más espectaculares de la Sierra de Guara — incluyendo el Mascún, Añisclo y Gorgol — y hemos recorrido los grandes senderos del Pirineo y los Picos de Europa con grupos de todos los niveles.",
     "certifications": [
       "Técnico Deportivo Barranquismo",
       "Escalada RFEM",
@@ -46,6 +45,10 @@ window.SITE_CONFIG = {
       "label": "Rutas completadas"
     }
   ],
+  "zoneInfo": {
+    "pirineos": { "title": "Pirineos", "desc": "Barranquismo, escalada y trekking en Sierra de Guara y el Pirineo aragonés." },
+    "picos": { "title": "Picos de Europa", "desc": "Trekking, escalada y aventura en el macizo calizo entre Asturias, Cantabria y León." }
+  },
   "services": [
     {
       "id": "senderismo",
@@ -64,7 +67,19 @@ window.SITE_CONFIG = {
         "photos/senderismo/IMG_8332.JPG",
         "photos/senderismo/IMG_4058.mov",
         "photos/senderismo/IMG_3827.mov"
-      ]
+      ],
+      "zones": {
+        "pirineos": [
+          { "title": "Pasarelas del río Vero (Alquézar)", "desc": "Paseo familiar por pasarelas colgadas sobre el cañón, con visita al pueblo medieval.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Trekking en Ordesa", "desc": "Ruta hasta la Cola de Caballo por el valle glaciar del Parque Nacional de Ordesa.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Ascensión a una cumbre de 3.000 m", "desc": "Jornada de alta montaña con salida al amanecer. Requiere buena forma física.", "duration": "Día completo", "level": "Avanzado" }
+        ],
+        "picos": [
+          { "title": "Anillo del Macizo Occidental (Cornión)", "desc": "Ruta circular por el Cornión, pasando por los Lagos de Covadonga y el refugio de Vegarredonda.", "duration": "2–3 días", "level": "Nivel medio" },
+          { "title": "Anillo del Macizo Central (Urrieles)", "desc": "La gran travesía entre refugios del macizo más alto de Picos, con vistas al Naranjo de Bulnes.", "duration": "3–4 días", "level": "Avanzado" },
+          { "title": "Anillo del Macizo Oriental (Ándara)", "desc": "Ruta circular por el macizo más oriental, entre antiguas minas y paisaje kárstico.", "duration": "2 días", "level": "Nivel medio" }
+        ]
+      }
     },
     {
       "id": "barranquismo",
@@ -83,7 +98,19 @@ window.SITE_CONFIG = {
         "photos/barranquismo/IMG_3791.JPG",
         "photos/barranquismo/IMG_3984.JPG",
         "photos/barranquismo/IMG_3672.mov"
-      ]
+      ],
+      "zones": {
+        "pirineos": [
+          { "title": "Barranquismo de iniciación", "desc": "Toboganes naturales, saltos opcionales y pozas de agua turquesa en Guara.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Barranquismo deportivo", "desc": "Rápeles de hasta 30 m y recorridos encajados en cañones de caliza.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Barranco vertical", "desc": "Cascadas encadenadas y rápeles técnicos para grupos con experiencia.", "duration": "Día completo", "level": "Avanzado" }
+        ],
+        "picos": [
+          { "title": "Barrancos de Liébana", "desc": "Descenso de cañones de aguas cristalinas en el valle de Liébana, a los pies de Picos de Europa.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Desfiladero de la Hermida", "desc": "Recorrido acuático por el impresionante desfiladero entre Cantabria y Liébana.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Barranco técnico de Áliva", "desc": "Rápeles encadenados en un cañón estrecho del macizo central.", "duration": "Día completo", "level": "Avanzado" }
+        ]
+      }
     },
     {
       "id": "escalada",
@@ -101,7 +128,19 @@ window.SITE_CONFIG = {
         "photos/escalada/IMG_4564.JPG",
         "photos/escalada/IMG_5334.JPG",
         "photos/escalada/IMG_9056.JPG"
-      ]
+      ],
+      "zones": {
+        "pirineos": [
+          { "title": "Escalada de iniciación", "desc": "Primeras vías en roca con cuerda desde arriba y técnica básica.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Escalada en los Mallos de Riglos", "desc": "Vías clásicas en las torres de conglomerado más famosas de Aragón.", "duration": "Día completo", "level": "Avanzado" },
+          { "title": "Escalada en Rodellar", "desc": "Vías deportivas en uno de los grandes templos de la escalada en caliza de Europa.", "duration": "Día completo", "level": "Nivel medio" }
+        ],
+        "picos": [
+          { "title": "Escalada en Tornos (Arenas de Cabrales)", "desc": "Vías de iniciación en roca caliza con vistas al valle del Cares.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Vías clásicas junto al Cares", "desc": "Escalada de nivel medio junto al mítico sendero del desfiladero.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Naranjo de Bulnes (Picu Urriellu)", "desc": "La cima mítica de Picos de Europa, para escaladores con experiencia.", "duration": "2 días", "level": "Avanzado" }
+        ]
+      }
     },
     {
       "id": "viaferrata",
@@ -119,7 +158,19 @@ window.SITE_CONFIG = {
         "photos/viaferrata/IMG_2587.JPG",
         "photos/viaferrata/IMG_2617.JPG",
         "photos/viaferrata/IMG_9891.JPG"
-      ]
+      ],
+      "zones": {
+        "pirineos": [
+          { "title": "Vía ferrata iniciación", "desc": "Paredes equipadas con cables y peldaños, con vistas abiertas al valle.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Vía ferrata + escalada", "desc": "Combina la vía ferrata con una vía de escalada corta para subir el nivel.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Vía ferrata de Añisclo", "desc": "Recorrido vertiginoso sobre el cañón de Añisclo, con pasarelas colgantes.", "duration": "Día completo", "level": "Nivel medio" }
+        ],
+        "picos": [
+          { "title": "Vía ferrata de Caín", "desc": "Ruta equipada junto al desfiladero del Cares, apta para iniciarse.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Vía ferrata de los Tornos", "desc": "Tramos equipados con cables y puentes colgantes sobre el valle.", "duration": "Medio día", "level": "Nivel medio" },
+          { "title": "Vía ferrata de Camarmeña", "desc": "Recorrido con vistas directas al Naranjo de Bulnes.", "duration": "Día completo", "level": "Nivel medio" }
+        ]
+      }
     },
     {
       "id": "raquetas",
@@ -137,7 +188,19 @@ window.SITE_CONFIG = {
         "photos/raquetas/IMG_1444.JPG",
         "photos/raquetas/IMG_1463.JPG",
         "photos/raquetas/IMG_1524.JPG"
-      ]
+      ],
+      "zones": {
+        "pirineos": [
+          { "title": "Raquetas de nieve", "desc": "Ruta tranquila por el bosque nevado, apta para toda la familia.", "duration": "1 día", "level": "Fácil" },
+          { "title": "Esquí de travesía", "desc": "Ascensión con pieles de foca y descenso fuera de pista por el Pirineo.", "duration": "1 día", "level": "Nivel medio-alto" },
+          { "title": "Travesía de varios días", "desc": "Ruta de varios días durmiendo en refugio, cruzando valles nevados.", "duration": "3–5 días", "level": "Nivel alto" }
+        ],
+        "picos": [
+          { "title": "Raquetas por los Lagos de Covadonga", "desc": "Ruta invernal tranquila hasta los lagos nevados, apta para toda la familia.", "duration": "1 día", "level": "Fácil" },
+          { "title": "Travesía nevada a Fuente Dé", "desc": "Ascenso hasta el mirador del Cable con el macizo central nevado al fondo.", "duration": "1 día", "level": "Nivel medio" },
+          { "title": "Travesía de varios días por los tres macizos", "desc": "Ruta de altura durmiendo en refugio, cruzando los tres macizos de Picos.", "duration": "3–4 días", "level": "Nivel alto" }
+        ]
+      }
     },
     {
       "id": "barranquismo-guara",
@@ -156,6 +219,11 @@ window.SITE_CONFIG = {
         "photos/barranquismo-guara/IMG_6022.JPG",
         "photos/barranquismo-guara/IMG_6025.JPG",
         "photos/barranquismo-guara/IMG_6026.WEBP"
+      ],
+      "options": [
+        { "title": "Barranco del Mascún", "desc": "El barranco más emblemático de Guara: rápeles, pozas y toboganes en un entorno espectacular.", "duration": "1 día (dentro de la semana)", "level": "Nivel medio" },
+        { "title": "Barranco de Añisclo", "desc": "Cañón profundo en el corazón de Ordesa, con pozas de agua cristalina.", "duration": "1 día (dentro de la semana)", "level": "Nivel medio-alto" },
+        { "title": "Barranco del Gorgol", "desc": "Descenso técnico con rápeles encadenados, ideal para grupos con experiencia.", "duration": "1 día (dentro de la semana)", "level": "Avanzado" }
       ]
     },
     {
@@ -177,6 +245,13 @@ window.SITE_CONFIG = {
         "photos/multiaventura/IMG_6022.JPG",
         "photos/multiaventura/IMG_6023.JPG",
         "photos/multiaventura/IMG_6024.JPG"
+      ],
+      "options": [
+        { "title": "Día de barranquismo", "desc": "Rápeles, saltos y pozas en uno de los barrancos de Guara.", "duration": "1 día (de los 5)", "level": "Nivel medio" },
+        { "title": "Día de escalada", "desc": "Iniciación o perfeccionamiento en vías de roca natural.", "duration": "1 día (de los 5)", "level": "Adaptable" },
+        { "title": "Día de trekking", "desc": "Ruta de senderismo por los valles o cumbres del Pirineo.", "duration": "1 día (de los 5)", "level": "Adaptable" },
+        { "title": "Día de rafting", "desc": "Bajada en balsa por los rápidos del río Gállego.", "duration": "1 día (de los 5)", "level": "Iniciación" },
+        { "title": "Día de vía ferrata", "desc": "Ascenso asegurado por una pared equipada con cables y peldaños.", "duration": "1 día (de los 5)", "level": "Adaptable" }
       ]
     },
     {
@@ -195,24 +270,29 @@ window.SITE_CONFIG = {
         "photos/grupos/IMG_6027.JPG",
         "photos/grupos/IMG_6028.JPG",
         "photos/grupos/IMG_6029.JPG"
+      ],
+      "options": [
+        { "title": "Team building multiaventura", "desc": "Actividades en equipo pensadas para fortalecer la cohesión del grupo.", "duration": "A medida", "level": "Adaptable" },
+        { "title": "Despedida de soltero/a", "desc": "Un día de aventura y adrenalina para celebrar por lo alto.", "duration": "A medida", "level": "Adaptable" },
+        { "title": "Escapada de empresa", "desc": "Jornada fuera de la oficina combinando aventura y desconexión.", "duration": "A medida", "level": "Adaptable" }
       ]
     }
   ],
   "testimonials": [
     {
-      "text": "El descenso del Mascún fue absolutamente brutal. Rápeles, pozas y toboganes naturales alucinantes. Nano conoce cada rincón del barranco y hace que todo sea seguro y divertido a la vez.",
+      "text": "El descenso del Mascún fue absolutamente brutal. Rápeles, pozas y toboganes naturales alucinantes. El equipo de ASTRAVIA conoce cada rincón del barranco y hace que todo sea seguro y divertido a la vez.",
       "author": "Carlos M.",
       "context": "Barranco del Mascún, Sierra de Guara",
       "avatar": "https://i.pravatar.cc/60?img=11"
     },
     {
-      "text": "Primera vez escalando en roca y Nano lo hizo fácil y emocionante. En pocas horas ya estaba en la pared sin miedo. El entorno del Pirineo es espectacular. Repito seguro.",
+      "text": "Primera vez escalando en roca y el equipo lo hizo fácil y emocionante. En pocas horas ya estaba en la pared sin miedo. El entorno del Pirineo es espectacular. Repito seguro.",
       "author": "Marta L.",
       "context": "Escalada en el Pirineo aragonés",
       "avatar": "https://i.pravatar.cc/60?img=5"
     },
     {
-      "text": "Hicimos la ruta circular de los Picos de Europa con Nano. Tres días inolvidables, buena compañía y vistas que quitan el aliento. Un guía que sabe lo que hace y transmite pasión por la montaña.",
+      "text": "Hicimos la ruta circular de los Picos de Europa con ASTRAVIA. Tres días inolvidables, buena compañía y vistas que quitan el aliento. Un equipo que sabe lo que hace y transmite pasión por la montaña.",
       "author": "Javier S.",
       "context": "Trekking Picos de Europa",
       "avatar": "https://i.pravatar.cc/60?img=33"

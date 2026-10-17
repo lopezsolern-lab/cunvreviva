@@ -270,7 +270,7 @@ lbPrev.addEventListener('click', () => lbNav(-1));
 lbNext.addEventListener('click', () => lbNav(1));
 
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape')      { closeLightbox(); closePhotoModal(); }
+  if (e.key === 'Escape')      { closeLightbox(); closePhotoModal(); closeActivityModal(); }
   if (e.key === 'ArrowLeft')   lbNav(-1);
   if (e.key === 'ArrowRight')  lbNav(1);
 });
@@ -278,6 +278,88 @@ document.addEventListener('keydown', e => {
 // Expose for config-loader (cards are built dynamically)
 window.__openPhotoModal = openPhotoModal;
 window.__openLightbox   = openLightbox;
+
+// ============================
+// SCROLL TO CONTACT
+// ============================
+function scrollToContact() {
+  const target = document.getElementById('contacto');
+  if (!target) return;
+  window.scrollTo({ top: target.offsetTop - 64, behavior: 'smooth' });
+}
+window.__scrollToContact = scrollToContact;
+
+// ============================
+// ACTIVITY OPTIONS MODAL
+// (per-card "Más información" menu — populated by config-loader. For
+// activities offered in both zones, a first "choose zone" step is shown
+// before the actual list of activity options.)
+// ============================
+const activityModal   = document.getElementById('activityModal');
+const amTitle         = activityModal.querySelector('.photo-modal__title');
+const amDesc          = activityModal.querySelector('.photo-modal__desc');
+const amBody          = activityModal.querySelector('.activity-modal__body');
+const amClose         = activityModal.querySelector('.photo-modal__close');
+const amBackdrop      = activityModal.querySelector('.photo-modal__backdrop');
+
+const interestedPrefix = { es: 'Me interesa', en: "I'm interested in", nl: 'Ik heb interesse in', fr: 'Je suis intéressé(e) par' };
+
+function openActivityModal(title, description, bodyHtml) {
+  amTitle.textContent = title;
+  amDesc.textContent  = description;
+  amBody.innerHTML    = bodyHtml;
+  activityModal.setAttribute('aria-hidden', 'false');
+  activityModal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeActivityModal() {
+  activityModal.classList.remove('open');
+  activityModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+amClose.addEventListener('click', closeActivityModal);
+amBackdrop.addEventListener('click', closeActivityModal);
+
+// Delegated clicks inside the modal body handle all three steps:
+// choosing a zone, going back to the zone step, and picking a final option.
+amBody.addEventListener('click', (e) => {
+  const zoneBtn = e.target.closest('.zone-card');
+  if (zoneBtn) {
+    const zone = zoneBtn.dataset.zone;
+    amBody.querySelectorAll('.activity-modal__step').forEach(step => {
+      step.hidden = !(step.dataset.step === 'options' && step.dataset.zone === zone);
+    });
+    return;
+  }
+
+  const backBtn = e.target.closest('.activity-modal__back');
+  if (backBtn) {
+    amBody.querySelectorAll('.activity-modal__step').forEach(step => {
+      step.hidden = step.dataset.step !== 'zones';
+    });
+    return;
+  }
+
+  const pickBtn = e.target.closest('.activity-option__pick');
+  if (pickBtn) {
+    closeActivityModal();
+    const sel = document.getElementById('servicio');
+    if (sel) {
+      Array.from(sel.options).forEach(o => { if (o.value === pickBtn.dataset.service) sel.value = pickBtn.dataset.service; });
+    }
+    const msg = document.getElementById('mensaje');
+    if (msg && !msg.value.trim()) {
+      const prefix = interestedPrefix[window.currentLang] || interestedPrefix.es;
+      const zoneSuffix = pickBtn.dataset.zoneLabel ? ` (${pickBtn.dataset.zoneLabel})` : '';
+      msg.value = `${prefix}: ${pickBtn.dataset.option}${zoneSuffix}`;
+    }
+    scrollToContact();
+  }
+});
+
+window.__openActivityModal = openActivityModal;
 
 // ============================
 // GALLERY CAROUSEL 3D
