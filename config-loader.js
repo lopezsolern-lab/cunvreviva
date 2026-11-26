@@ -333,15 +333,24 @@
   function iconCalendar() {
     return '<svg viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M8 5v3l2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" fill="none"/></svg>';
   }
+  function iconCheck() {
+    return '<svg viewBox="0 0 16 16" width="13" height="13"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  }
 
   // ── Activity-option cards (used inside the "Más información" modal) ───────
   function optionsGridHtml(opts, pickLabel, selectLabel, zoneLabel) {
     var zoneAttr = zoneLabel ? ' data-zone-label="' + zoneLabel + '"' : '';
     return opts.map(function(o) {
+      var highlightsHtml = (o.highlights && o.highlights.length)
+        ? '<ul class="activity-option__highlights">' + o.highlights.map(function(h) {
+            return '<li>' + iconCheck() + '<span>' + h + '</span></li>';
+          }).join('') + '</ul>'
+        : '';
       return '<div class="activity-option">' +
         '<div class="activity-option__body">' +
           '<h4>' + o.title + '</h4>' +
           '<p>' + o.desc + '</p>' +
+          highlightsHtml +
           '<ul class="activity-option__meta">' +
             '<li>' + iconClock() + ' ' + o.duration + '</li>' +
             '<li>' + iconStar() + ' ' + o.level + '</li>' +

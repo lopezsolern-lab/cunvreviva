@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
     "phone": "+34 600 000 000",
     "instagram": "@astravia",
     "location": "Pirineos · Sierra de Guara · Picos de Europa",
-    "accentColor": "#f5a623"
+    "accentColor": "#2dd4bf"
   },
   "team": {
     "photo": "photos/guide-profile.JPG",
@@ -72,12 +72,55 @@ window.SITE_CONFIG = {
         "pirineos": [
           { "title": "Pasarelas del río Vero (Alquézar)", "desc": "Paseo familiar por pasarelas colgadas sobre el cañón, con visita al pueblo medieval.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Trekking en Ordesa", "desc": "Ruta hasta la Cola de Caballo por el valle glaciar del Parque Nacional de Ordesa.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Ibón de Respomuso", "desc": "Ascenso por el valle de Tena hasta uno de los lagos glaciares más espectaculares del Pirineo aragonés, con el embalse y las cumbres de más de 3.000 m como telón de fondo.", "duration": "Día completo", "level": "Nivel medio-alto" },
           { "title": "Ascensión a una cumbre de 3.000 m", "desc": "Jornada de alta montaña con salida al amanecer. Requiere buena forma física.", "duration": "Día completo", "level": "Avanzado" }
         ],
         "picos": [
-          { "title": "Anillo del Macizo Occidental (Cornión)", "desc": "Ruta circular por el Cornión, pasando por los Lagos de Covadonga y el refugio de Vegarredonda.", "duration": "2–3 días", "level": "Nivel medio" },
-          { "title": "Anillo del Macizo Central (Urrieles)", "desc": "La gran travesía entre refugios del macizo más alto de Picos, con vistas al Naranjo de Bulnes.", "duration": "3–4 días", "level": "Avanzado" },
-          { "title": "Anillo del Macizo Oriental (Ándara)", "desc": "Ruta circular por el macizo más oriental, entre antiguas minas y paisaje kárstico.", "duration": "2 días", "level": "Nivel medio" }
+          {
+            "title": "Anillo Vindio",
+            "desc": "La versión más accesible del gran recorrido circular de Picos de Europa — ideal para vivir la experiencia de refugio en refugio sin enfrentarte a las etapas más exigentes. Lagos de Covadonga, refugio de Vegarredonda y noche en Vega de Ario, con el Naranjo de Bulnes recortado al amanecer.",
+            "duration": "2–3 días / 1–2 noches en refugio",
+            "level": "Nivel medio",
+            "highlights": [
+              "Noche en el refugio de Vega de Ario con el Naranjo de Bulnes de telón de fondo",
+              "Parada en el Mirador de Ordiales, uno de los balcones más fotografiados de Picos",
+              "Reserva de refugios y logística de equipaje gestionada por nosotros"
+            ]
+          },
+          {
+            "title": "Anillo Extremo",
+            "desc": "La variante más dura y técnica del anillo, reservada a quien busca la Picos de Europa más auténtica y salvaje. Subimos en teleférico desde Fuente Dé para ganar altura desde el primer paso, cruzamos el collado de Horcados Rojos junto al refugio de Cabaña Verónica, suspendido a 2.325 m frente al Naranjo de Bulnes, y bajamos hacia el refugio de Collado Jermoso antes de completar la travesía.",
+            "duration": "3–4 días / 2–3 noches en refugio",
+            "level": "Avanzado",
+            "highlights": [
+              "Noche en el icónico refugio de Cabaña Verónica, a los pies del Naranjo de Bulnes",
+              "Ascenso en teleférico de Fuente Dé incluido en la logística de la ruta",
+              "La variante más alta y técnica del anillo — para quien ya tiene experiencia en alta montaña",
+              "Operadores locales que conocen cada paso técnico del recorrido"
+            ]
+          },
+          {
+            "title": "Anillo de los Tres Macizos",
+            "desc": "La gran travesía completa: cruzamos los tres macizos de Picos de Europa en un único recorrido, de refugio en refugio. Empezamos en el macizo Occidental junto a los Lagos de Covadonga, cruzamos el macizo Central bajo el Naranjo de Bulnes y terminamos en el paisaje kárstico y minero del macizo Oriental, en Ándara.",
+            "duration": "5–6 días / 4–5 noches en refugio",
+            "level": "Avanzado",
+            "highlights": [
+              "El único recorrido que une los tres macizos de Picos de Europa en una sola travesía",
+              "Noches en varios de los refugios más emblemáticos del parque",
+              "Logística completa de refugios y traslados de equipaje incluida"
+            ]
+          },
+          {
+            "title": "Ruta del Cares — La Garganta Divina",
+            "desc": "La ruta de senderismo más famosa de España, y con razón. Un sendero tallado en la roca entre Poncebos y Caín que serpentea colgado sobre el desfiladero del Cares durante 12 km, con el río rugiendo decenas de metros más abajo.",
+            "duration": "Día completo",
+            "level": "Nivel medio",
+            "highlights": [
+              "Traslado organizado entre Poncebos y Caín — no repites el mismo camino dos veces",
+              "Túneles excavados a mano y pasarelas colgadas sobre el cañón",
+              "Parada en Caín para probar la gastronomía local antes de volver"
+            ]
+          }
         ]
       }
     },
@@ -102,12 +145,14 @@ window.SITE_CONFIG = {
       "zones": {
         "pirineos": [
           { "title": "Barranquismo de iniciación", "desc": "Toboganes naturales, saltos opcionales y pozas de agua turquesa en Guara.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Barranco de Peonera", "desc": "Uno de los descensos más fotogénicos de Guara: toboganes encadenados y pozas color turquesa en un cañón estrecho y luminoso.", "duration": "Medio día", "level": "Nivel medio" },
           { "title": "Barranquismo deportivo", "desc": "Rápeles de hasta 30 m y recorridos encajados en cañones de caliza.", "duration": "Día completo", "level": "Nivel medio" },
           { "title": "Barranco vertical", "desc": "Cascadas encadenadas y rápeles técnicos para grupos con experiencia.", "duration": "Día completo", "level": "Avanzado" }
         ],
         "picos": [
           { "title": "Barrancos de Liébana", "desc": "Descenso de cañones de aguas cristalinas en el valle de Liébana, a los pies de Picos de Europa.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Desfiladero de la Hermida", "desc": "Recorrido acuático por el impresionante desfiladero entre Cantabria y Liébana.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Barranco del Urdón (Tresviso)", "desc": "Descenso técnico junto al antiguo teleférico minero de Tresviso, en uno de los rincones más remotos de Liébana.", "duration": "Día completo", "level": "Avanzado" },
           { "title": "Barranco técnico de Áliva", "desc": "Rápeles encadenados en un cañón estrecho del macizo central.", "duration": "Día completo", "level": "Avanzado" }
         ]
       }
@@ -133,12 +178,24 @@ window.SITE_CONFIG = {
         "pirineos": [
           { "title": "Escalada de iniciación", "desc": "Primeras vías en roca con cuerda desde arriba y técnica básica.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Escalada en los Mallos de Riglos", "desc": "Vías clásicas en las torres de conglomerado más famosas de Aragón.", "duration": "Día completo", "level": "Avanzado" },
+          { "title": "Escalada en Vadiello", "desc": "Vías deportivas sobre el pantano de Vadiello, con una de las paredes calizas más fotogénicas de la Sierra de Guara.", "duration": "Medio día", "level": "Nivel medio" },
           { "title": "Escalada en Rodellar", "desc": "Vías deportivas en uno de los grandes templos de la escalada en caliza de Europa.", "duration": "Día completo", "level": "Nivel medio" }
         ],
         "picos": [
           { "title": "Escalada en Tornos (Arenas de Cabrales)", "desc": "Vías de iniciación en roca caliza con vistas al valle del Cares.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Vías clásicas junto al Cares", "desc": "Escalada de nivel medio junto al mítico sendero del desfiladero.", "duration": "Día completo", "level": "Nivel medio" },
-          { "title": "Naranjo de Bulnes (Picu Urriellu)", "desc": "La cima mítica de Picos de Europa, para escaladores con experiencia.", "duration": "2 días", "level": "Avanzado" }
+          { "title": "Escalada en el Macizo de Ándara", "desc": "Crestas y torres calizas del macizo oriental, en un entorno kárstico salvaje y mucho menos frecuentado que el resto de Picos.", "duration": "Día completo", "level": "Avanzado" },
+          {
+            "title": "Naranjo de Bulnes (Picu Urriellu)",
+            "desc": "La cima más icónica de Picos de Europa — una torre caliza vertical que se reconoce desde media España. Subida con noche en refugio a sus pies antes del asalto a una de las paredes con más historia de la escalada española.",
+            "duration": "2 días / 1 noche en refugio",
+            "level": "Avanzado",
+            "highlights": [
+              "Noche en refugio a los pies de la torre antes del ascenso",
+              "Una de las paredes con más historia de la escalada española",
+              "Solo para escaladores con experiencia en roca y grandes paredes"
+            ]
+          }
         ]
       }
     },
@@ -162,11 +219,13 @@ window.SITE_CONFIG = {
       "zones": {
         "pirineos": [
           { "title": "Vía ferrata iniciación", "desc": "Paredes equipadas con cables y peldaños, con vistas abiertas al valle.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Vía ferrata de Lecina", "desc": "Recorrido asequible sobre el río Vero, perfecto para iniciarse con panorámicas abiertas sobre la Sierra de Guara.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Vía ferrata + escalada", "desc": "Combina la vía ferrata con una vía de escalada corta para subir el nivel.", "duration": "Día completo", "level": "Nivel medio" },
           { "title": "Vía ferrata de Añisclo", "desc": "Recorrido vertiginoso sobre el cañón de Añisclo, con pasarelas colgantes.", "duration": "Día completo", "level": "Nivel medio" }
         ],
         "picos": [
           { "title": "Vía ferrata de Caín", "desc": "Ruta equipada junto al desfiladero del Cares, apta para iniciarse.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Vía ferrata de Poncebos", "desc": "Tramos equipados justo donde arranca la Ruta del Cares, con vistas al desfiladero desde el primer peldaño.", "duration": "Medio día", "level": "Nivel medio" },
           { "title": "Vía ferrata de los Tornos", "desc": "Tramos equipados con cables y puentes colgantes sobre el valle.", "duration": "Medio día", "level": "Nivel medio" },
           { "title": "Vía ferrata de Camarmeña", "desc": "Recorrido con vistas directas al Naranjo de Bulnes.", "duration": "Día completo", "level": "Nivel medio" }
         ]
@@ -192,11 +251,13 @@ window.SITE_CONFIG = {
       "zones": {
         "pirineos": [
           { "title": "Raquetas de nieve", "desc": "Ruta tranquila por el bosque nevado, apta para toda la familia.", "duration": "1 día", "level": "Fácil" },
+          { "title": "Raquetas por el Valle de Pineta", "desc": "Ruta circular por el circo glaciar nevado de Pineta, uno de los rincones más imponentes de Ordesa en invierno.", "duration": "1 día", "level": "Fácil-medio" },
           { "title": "Esquí de travesía", "desc": "Ascensión con pieles de foca y descenso fuera de pista por el Pirineo.", "duration": "1 día", "level": "Nivel medio-alto" },
           { "title": "Travesía de varios días", "desc": "Ruta de varios días durmiendo en refugio, cruzando valles nevados.", "duration": "3–5 días", "level": "Nivel alto" }
         ],
         "picos": [
           { "title": "Raquetas por los Lagos de Covadonga", "desc": "Ruta invernal tranquila hasta los lagos nevados, apta para toda la familia.", "duration": "1 día", "level": "Fácil" },
+          { "title": "Raquetas al Mirador de Ordiales", "desc": "Ascenso desde Sotres hasta uno de los balcones nevados más espectaculares de Picos, con el Naranjo de Bulnes al frente.", "duration": "1 día", "level": "Nivel medio" },
           { "title": "Travesía nevada a Fuente Dé", "desc": "Ascenso hasta el mirador del Cable con el macizo central nevado al fondo.", "duration": "1 día", "level": "Nivel medio" },
           { "title": "Travesía de varios días por los tres macizos", "desc": "Ruta de altura durmiendo en refugio, cruzando los tres macizos de Picos.", "duration": "3–4 días", "level": "Nivel alto" }
         ]

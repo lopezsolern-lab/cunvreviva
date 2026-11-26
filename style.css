@@ -9,8 +9,8 @@
   --bg-3: #1a1a1a;
   --text: #f5f5f7;
   --text-muted: #86868b;
-  --accent: #f5a623;
-  --accent-2: #e8941a;
+  --accent: #2dd4bf;
+  --accent-2: #14b8a6;
   --border: rgba(255,255,255,0.08);
   --radius: 16px;
   --radius-lg: 24px;
@@ -128,6 +128,60 @@ input, textarea, select { font-family: var(--font); }
   letter-spacing: -0.01em;
 }
 .nav__logo svg { color: var(--accent); }
+
+/* ============================
+   INTRO / BIENVENIDA
+   ============================ */
+body.intro-active { overflow: hidden; }
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  cursor: pointer;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .6s ease, visibility .6s ease;
+}
+.intro-overlay--hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.intro-overlay__sphere {
+  width: 180px;
+  height: 180px;
+  color: var(--accent);
+  opacity: 0;
+  transform: scale(.85);
+  animation: introSphereIn .7s ease forwards;
+}
+@keyframes introSphereIn { to { opacity: 1; transform: scale(1); } }
+.intro-overlay__welcome {
+  font-family: var(--font);
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  text-align: center;
+  padding: 0 24px;
+  opacity: 0;
+  animation: introTextIn .5s ease .3s forwards;
+  transition: opacity .15s ease;
+}
+.intro-overlay__welcome--swap { opacity: 0; }
+@keyframes introTextIn { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .intro-overlay__sphere, .intro-overlay__welcome {
+    animation: none; opacity: 1; transform: none;
+  }
+  .intro-overlay__welcome--swap { opacity: 1; }
+}
 
 /* ============================
    LOGO — animated orbiting sphere
@@ -391,11 +445,11 @@ input, textarea, select { font-family: var(--font); }
 .service-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow);
-  border-color: rgba(245,166,35,0.3);
+  border-color: rgba(45,212,191,0.3);
 }
 .service-card--featured {
   border-color: var(--accent);
-  box-shadow: 0 0 40px rgba(245,166,35,0.15);
+  box-shadow: 0 0 40px rgba(45,212,191,0.15);
 }
 .service-card__img {
   position: relative;
@@ -580,7 +634,7 @@ input, textarea, select { font-family: var(--font); }
 }
 .testimonial:hover {
   transform: translateY(-4px);
-  border-color: rgba(245,166,35,0.3);
+  border-color: rgba(45,212,191,0.3);
 }
 .testimonial__stars { color: var(--accent); font-size: 1.1rem; letter-spacing: 2px; }
 .testimonial p { color: var(--text-muted); line-height: 1.75; font-size: 0.97rem; flex: 1; }
@@ -618,7 +672,7 @@ input, textarea, select { font-family: var(--font); }
   overflow: hidden;
   transition: border-color 0.3s;
 }
-.faq__item.open { border-color: rgba(245,166,35,0.3); }
+.faq__item.open { border-color: rgba(45,212,191,0.3); }
 .faq__question {
   width: 100%;
   display: flex;
@@ -828,7 +882,7 @@ input, textarea, select { font-family: var(--font); }
   pointer-events: none;
   transition: opacity 0.3s, transform 0.3s;
   z-index: 999;
-  box-shadow: 0 8px 24px rgba(245,166,35,0.4);
+  box-shadow: 0 8px 24px rgba(45,212,191,0.4);
 }
 .back-to-top svg { width: 20px; height: 20px; }
 .back-to-top.visible { opacity: 1; pointer-events: auto; }
@@ -953,7 +1007,7 @@ input, textarea, select { font-family: var(--font); }
 .lang-btn:hover { color: var(--text); }
 .lang-btn--active {
   color: var(--accent);
-  background: rgba(245,166,35,0.12);
+  background: rgba(45,212,191,0.12);
   border-radius: 980px;
 }
 /* Mobile menu lang */
@@ -976,7 +1030,7 @@ input, textarea, select { font-family: var(--font); }
 .lang-switcher--mobile .lang-btn--active {
   border-color: var(--accent);
   color: var(--accent);
-  background: rgba(245,166,35,0.08);
+  background: rgba(45,212,191,0.08);
 }
 
 /* ============================
@@ -1405,7 +1459,7 @@ input, textarea, select { font-family: var(--font); }
   transition: border-color .2s ease, transform .2s ease;
 }
 .activity-option:hover {
-  border-color: rgba(245,166,35,.35);
+  border-color: rgba(45,212,191,.35);
   transform: translateY(-2px);
 }
 .activity-option__body h4 {
@@ -1418,6 +1472,27 @@ input, textarea, select { font-family: var(--font); }
   color: var(--text-muted);
   font-size: .88rem;
   line-height: 1.6;
+}
+.activity-option__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.activity-option__highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: .82rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+.activity-option__highlights li svg {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 3px;
 }
 .activity-option__meta {
   display: flex;
