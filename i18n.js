@@ -160,24 +160,26 @@ window.TRANSLATIONS = {
           { title:'Vero River walkways (Alquézar)', desc:'A family-friendly walk along cliffside walkways over the canyon, with a visit to the medieval village.', duration:'Half day', level:'Beginner' },
           { title:'Ordesa trek', desc:'Hike to the Cola de Caballo waterfall through Ordesa National Park\'s glacial valley.', duration:'Full day', level:'Intermediate' },
           { title:'Ibón de Respomuso', desc:'A climb through the Tena valley to one of the most spectacular glacial lakes in the Aragonese Pyrenees, with its reservoir and 3,000 m peaks as a backdrop.', duration:'Full day', level:'Intermediate-advanced' },
+          { title:'Ibón de Plan (Basa de la Mora)', desc:'A hike to a glacial lake at 1,910 m in the Chistau valley, through pine forest and alpine meadow — local legend says a Moorish princess drowned in its waters.', duration:'Full day', level:'Intermediate' },
           { title:'Ascent of a 3,000 m peak', desc:'A high-mountain day starting at sunrise. Good physical fitness required.', duration:'Full day', level:'Advanced' }
         ], picos: [
           { title:'Vindio Ring', desc:'The most accessible version of the great circular Picos de Europa route — ideal for the hut-to-hut experience without tackling the hardest stages. Covadonga Lakes, the Vegarredonda refuge and a night at Vega de Ario, with the Naranjo de Bulnes silhouetted at sunrise.', duration:'2–3 days / 1–2 nights in refuge', level:'Intermediate', highlights:['A night at the Vega de Ario refuge with the Naranjo de Bulnes as a backdrop','A stop at the Ordiales viewpoint, one of the most photographed balconies in Picos','Refuge bookings and luggage logistics handled by us'] },
           { title:'Extremo Ring', desc:'The hardest, most technical variant of the ring — reserved for those seeking the most authentic, wildest Picos de Europa. We ride the Fuente Dé cable car to gain height from the first step, cross the Horcados Rojos pass by the Cabaña Verónica refuge, perched at 2,325 m facing the Naranjo de Bulnes, and descend toward the Collado Jermoso refuge before completing the traverse.', duration:'3–4 days / 2–3 nights in refuge', level:'Advanced', highlights:['A night at the iconic Cabaña Verónica refuge, at the foot of the Naranjo de Bulnes','The Fuente Dé cable car ascent included in the route logistics','The highest, most technical variant of the ring — for those with high-mountain experience','Local operators who know every technical step of the route'] },
           { title:'Three Massifs Ring', desc:'The great complete traverse: we cross all three massifs of Picos de Europa in a single hut-to-hut route. Starting in the Western massif by the Covadonga Lakes, crossing the Central massif beneath the Naranjo de Bulnes, and finishing in the karst and mining landscape of the Eastern massif, in Ándara.', duration:'5–6 days / 4–5 nights in refuge', level:'Advanced', highlights:['The only route linking all three massifs of Picos de Europa in a single traverse','Nights at several of the park\'s most iconic refuges','Full refuge and luggage-transfer logistics included'] },
-          { title:'Cares Gorge — The Divine Gorge', desc:'Spain\'s most famous hiking trail, and for good reason. A path carved into the rock between Poncebos and Caín that winds above the Cares gorge for 12 km, with the river roaring dozens of metres below.', duration:'Full day', level:'Intermediate', highlights:['Organised transfer between Poncebos and Caín — you never retrace your steps','Hand-dug tunnels and footbridges hanging over the canyon','A stop in Caín to try the local food before heading back'] }
+          { title:'Cares Gorge — The Divine Gorge', desc:'Spain\'s most famous hiking trail, and for good reason. A path carved into the rock between Poncebos and Caín that winds above the Cares gorge for 12 km, with the river roaring dozens of metres below.', duration:'Full day', level:'Intermediate', highlights:['Organised transfer between Poncebos and Caín — you never retrace your steps','Hand-dug tunnels and footbridges hanging over the canyon','A stop in Caín to try the local food before heading back'] },
+          { title:'Ascents of iconic peaks', desc:'Guided ascents of some of the most iconic summits in Picos de Europa: Torre de Cerredo (2,648 m, the massif\'s highest point), Peña Vieja (2,619 m, reached from the Fuente Dé cable car) or Pico Tesorero (2,570 m), with views of the Naranjo de Bulnes, Llambrión and Peña Santa.', duration:'Full day', level:'Intermediate-advanced' }
         ] } },
       { id:'barranquismo',    title:'Canyoning',                  badge:'Most popular',  description:'Canyon descents with abseils, jumps, natural slides and crystal-clear pools. Pure water adrenaline in the best canyons of the Pyrenees.', duration:'1 day', difficulty:'Medium', season:'June–September',
         zones: { pirineos: [
-          { title:'Canyoning for beginners', desc:'Natural slides, optional jumps and turquoise pools in Guara.', duration:'Half day', level:'Beginner' },
+          { title:'Barbaruens Canyon (beginner)', desc:'Natural slides and small optional jumps in the lower section of the Barbaruens canyon, in the Benasque valley — ideal for families and first water experiences.', duration:'Half day', level:'Beginner' },
           { title:'Peonera Canyon', desc:'One of Guara\'s most photogenic descents: chained natural slides and turquoise pools in a narrow, bright gorge.', duration:'Half day', level:'Intermediate' },
           { title:'Sport canyoning', desc:'Abseils up to 30 m through narrow limestone gorges.', duration:'Full day', level:'Intermediate' },
           { title:'Vertical canyon', desc:'Chained waterfalls and technical abseils for experienced groups.', duration:'Full day', level:'Advanced' }
         ], picos: [
           { title:'Liébana Canyons', desc:'Descend crystal-clear water canyons in the Liébana valley, at the foot of Picos de Europa.', duration:'Half day', level:'Beginner' },
-          { title:'Hermida Gorge', desc:'A water route through the impressive gorge between Cantabria and Liébana.', duration:'Full day', level:'Intermediate' },
-          { title:'Urdón Canyon (Tresviso)', desc:'A technical descent beside the old mining cable car of Tresviso, in one of the most remote corners of Liébana.', duration:'Full day', level:'Advanced' },
-          { title:'Áliva technical canyon', desc:'Chained abseils through a narrow canyon in the central massif.', duration:'Full day', level:'Advanced' }
+          { title:'Rubó Canyon (La Molina)', desc:'A level-1 Asturian canyon, perfect for first-timers, with gentle slides and calm pools.', duration:'Half day', level:'Beginner' },
+          { title:'Vallegón Canyon', desc:'A level-2 Asturian canyon, with abseils up to 22 m, slides and optional jumps over a 2-hour route.', duration:'Half day', level:'Intermediate' },
+          { title:'La Farfada Canyon (Valdeón, León)', desc:'One of the authorised canyoning zones inside the National Park, in the León-side Valdeón valley, with a technical route through limestone walls.', duration:'Half day', level:'Intermediate' }
         ] } },
       { id:'escalada',        title:'Rock Climbing',              badge:'All levels',    description:'Introduction and progression on natural rock faces in the Pyrenees. Technique, mental strength and pure adrenaline under expert supervision. Adapted from beginner to advanced.', duration:'Half day or full day', difficulty:'Adapted to your level', season:'Spring–Autumn',
         zones: { pirineos: [
@@ -187,8 +189,8 @@ window.TRANSLATIONS = {
           { title:'Climbing in Rodellar', desc:'Sport routes in one of Europe\'s great limestone climbing temples.', duration:'Full day', level:'Intermediate' }
         ], picos: [
           { title:'Climbing in Tornos (Arenas de Cabrales)', desc:'Beginner routes on limestone with views over the Cares valley.', duration:'Half day', level:'Beginner' },
-          { title:'Classic routes by the Cares', desc:'Intermediate climbing next to the legendary gorge trail.', duration:'Full day', level:'Intermediate' },
-          { title:'Climbing in the Ándara Massif', desc:'Limestone ridges and towers in the eastern massif, in a wild karst setting far less crowded than the rest of Picos.', duration:'Full day', level:'Advanced' },
+          { title:'Sport climbing for beginners (Bejes)', desc:'Well-bolted sport routes in the beginner sector of Bejes, deep in Liébana, with 15–20 m climbs perfect for starting out on real rock.', duration:'Half day', level:'Beginner' },
+          { title:'Climbing in Fuente Dé (with cable car)', desc:'Ride the Fuente Dé cable car up to "El Cable" at 1,823 m, then climb easy routes by Horcados Rojos with the central massif in view.', duration:'Half day', level:'Intermediate' },
           { title:'Naranjo de Bulnes (Picu Urriellu)', desc:'Picos de Europa\'s most iconic peak — a vertical limestone tower recognisable from half of Spain. Climb with a night in a refuge at its foot before tackling one of the most historic walls in Spanish climbing.', duration:'2 days / 1 night in refuge', level:'Advanced', highlights:['A night in a refuge at the foot of the tower before the ascent','One of the most historic walls in Spanish climbing','For experienced rock and big-wall climbers only'] }
         ] } },
       { id:'viaferrata',      title:'Via Ferrata',               badge:'All levels',    description:'Climb vertical walls equipped with steel cables, rungs and handrails. The thrill of climbing with the safety of being always secured. No prior experience needed.', duration:'Half day or full day', difficulty:'Adapted to your level', season:'Spring–Autumn',
@@ -196,12 +198,21 @@ window.TRANSLATIONS = {
           { title:'Via ferrata — beginner route', desc:'Cable-and-rung routes up the rock with open valley views.', duration:'Half day', level:'Beginner' },
           { title:'Lecina via ferrata', desc:'An approachable route above the Vero river, perfect for beginners, with open views over Sierra de Guara.', duration:'Half day', level:'Beginner' },
           { title:'Via ferrata + climbing', desc:'Combine the via ferrata with a short climbing route to step it up.', duration:'Full day', level:'Intermediate' },
-          { title:'Añisclo via ferrata', desc:'A vertigo-inducing route above the Añisclo canyon, with hanging footbridges.', duration:'Full day', level:'Intermediate' }
+          { title:'Iserías via ferrata', desc:'In Canfranc-Estación, Aragón valley, graded K3+, with exposed sections over the valley.', duration:'Half day', level:'Intermediate-advanced' },
+          { title:'El Escuacho via ferrata', desc:'In Escarrilla, Tena valley, with progressive sectors K1/K2, K3 and K4 — you choose how far to go.', duration:'Half day', level:'Intermediate-advanced' },
+          { title:'Escarrilla via ferrata (K1)', desc:'A short, secured 50 m route in Escarrilla, ideal for children and first-time via ferrata experiences.', duration:'1 hour', level:'Beginner' },
+          { title:'Refogons via ferrata', desc:'In Campo, Ésera valley, a short but vertical route with overhangs and a Tibetan bridge over a cave. Graded K4.', duration:'Half day', level:'Advanced' }
         ], picos: [
           { title:'Caín via ferrata', desc:'An equipped route next to the Cares gorge, suitable for beginners.', duration:'Half day', level:'Beginner' },
           { title:'Poncebos via ferrata', desc:'Equipped sections right where the Cares trail begins, with views over the gorge from the very first rung.', duration:'Half day', level:'Intermediate' },
           { title:'Tornos via ferrata', desc:'Sections equipped with cables and suspension bridges over the valley.', duration:'Half day', level:'Intermediate' },
-          { title:'Camarmeña via ferrata', desc:'A route with direct views of the Naranjo de Bulnes.', duration:'Full day', level:'Intermediate' }
+          { title:'Camarmeña via ferrata', desc:'A route with direct views of the Naranjo de Bulnes.', duration:'Full day', level:'Intermediate' },
+          { title:'La Hermida via ferrata', desc:'One of four equipped routes in the La Hermida gorge, between Panes and Potes, with vertical sections above the Deva river.', duration:'Half day', level:'Intermediate-advanced' },
+          { title:'Combo: three via ferratas in one day (La Hermida)', desc:'Chain the gorge\'s three most approachable routes — El Milar, Escalera al Cielo and La Hermida — in a single day.', duration:'Full day', level:'Intermediate-advanced' },
+          { title:'Peñarruscos (K6)', desc:'The hardest route in the La Hermida gorge — only for those with experience on demanding via ferratas.', duration:'Half day', level:'Advanced' },
+          { title:'Camaleño via ferrata (K4)', desc:'Also known as "Los Llanos", with K2, K3 and K4 sections, a Tibetan bridge and about 70 m of elevation gain.', duration:'Half day', level:'Intermediate-advanced' },
+          { title:'Valdeón via ferrata', desc:'By the Mirador del Tombo, in Cordiñanes de Valdeón — the first via ferrata ever built inside Picos de Europa National Park.', duration:'Half day', level:'Intermediate' },
+          { title:'Vidosa via ferrata', desc:'Near Arriondas, Asturias, one of the best-known via ferratas in the area, with good access and valley views.', duration:'Half day', level:'Intermediate' }
         ] } },
       { id:'raquetas',        title:'Snowshoeing & Ski Touring',  badge:'Winter',        description:'The silence of the snow-covered mountain. Snowshoe or ski touring routes to experience the Pyrenean winter at its best.', duration:'1–5 days', difficulty:'Low–High', season:'December–March',
         zones: { pirineos: [
@@ -213,23 +224,28 @@ window.TRANSLATIONS = {
           { title:'Snowshoeing to the Covadonga Lakes', desc:'A gentle winter route to the snow-covered lakes, suitable for the whole family.', duration:'1 day', level:'Easy' },
           { title:'Snowshoeing to the Ordiales viewpoint', desc:'A climb from Sotres to one of the most spectacular snow-covered balconies in Picos, facing the Naranjo de Bulnes.', duration:'1 day', level:'Intermediate' },
           { title:'Snowy traverse to Fuente Dé', desc:'Climb to the Cable viewpoint with the snow-covered central massif behind.', duration:'1 day', level:'Intermediate' },
-          { title:'Multi-day traverse of the three massifs', desc:'A high-altitude route sleeping in mountain huts, crossing all three massifs of Picos.', duration:'3–4 days', level:'Advanced' }
+          { title:'Snowshoeing in the Valdeón valley (León)', desc:'A circular route from Posada de Valdeón through Santa Marina de Valdeón to the Torones springs and Los Cornijales, with views of the Western Massif and the Salinas and Friero towers.', duration:'1 day', level:'Intermediate' }
         ] } },
       { id:'barranquismo-guara', title:'Canyoning Week',         badge:'Sierra de Guara', description:'A full week in Sierra de Guara and the Aragonese Pyrenees. Descent of the legendary Mascún canyon, Añisclo, Gorgol and more. Accommodation, guide and equipment included.', duration:'5–7 days', difficulty:'Medium–High', season:'June–September',
         options: [
-          { title:'Mascún Canyon', desc:'Guara\'s most iconic canyon: abseils, pools and slides in a spectacular setting.', duration:'1 day (within the week)', level:'Intermediate' },
-          { title:'Añisclo Canyon', desc:'A deep gorge at the heart of Ordesa, with crystal-clear pools.', duration:'1 day (within the week)', level:'Intermediate–advanced' },
-          { title:'Gorgol Canyon', desc:'A technical descent with chained abseils, ideal for experienced groups.', duration:'1 day (within the week)', level:'Advanced' }
+          { title:'A week in the Pyrenees & Sierra de Guara', desc:'A full week descending the best canyons of the Aragonese Pyrenees and Sierra de Guara, with accommodation, guide and equipment included. We send you the canyon selection based on the group\'s level.', duration:'5–7 days', level:'Medium-high' },
+          { title:'A week in Picos de Europa', desc:'A week of canyoning across Asturias, Cantabria and León, combining the most interesting canyons around Picos de Europa depending on the season and the group\'s level.', duration:'5–7 days', level:'Medium-high' }
         ] },
       { id:'multiaventura',   title:'Multi-Adventure Week',       badge:'5 days · 5 activities', description:'Five days, five different adventures. One day we descend a canyon with abseils and pools. The next we climb a rock face. We trek high-altitude trails, ride the river on a rafting trip and tackle a via ferrata. You choose the combination — I organise everything.', duration:'5 days', difficulty:'Adaptable', season:'Spring–Autumn',
-        options: [
+        zones: { pirineos: [
           { title:'Canyoning day', desc:'Abseils, jumps and pools in one of Guara\'s canyons.', duration:'1 day (of 5)', level:'Intermediate' },
           { title:'Climbing day', desc:'Introduction or improvement on natural rock routes.', duration:'1 day (of 5)', level:'Adaptable' },
           { title:'Trekking day', desc:'A hiking route through the valleys or peaks of the Pyrenees.', duration:'1 day (of 5)', level:'Adaptable' },
           { title:'Rafting day', desc:'Raft down the rapids of the Gállego river.', duration:'1 day (of 5)', level:'Beginner' },
           { title:'Via ferrata day', desc:'A secured climb up a cable-and-rung equipped rock face.', duration:'1 day (of 5)', level:'Adaptable' }
-        ] },
-      { id:'grupos',          title:'Groups & Corporate',         badge:'Groups',        description:'Team building, celebrations or friends\' getaways. Personalised multi-adventure experiences for groups of up to 12 people in unique natural settings.', duration:'Custom', difficulty:'Adaptable', season:'Year-round',
+        ], picos: [
+          { title:'Canyoning day', desc:'Descend one of the Liébana canyons, at the foot of Picos de Europa.', duration:'1 day (of 5)', level:'Intermediate' },
+          { title:'Climbing day', desc:'Climbing in Tornos (Arenas de Cabrales) or around Fuente Dé.', duration:'1 day (of 5)', level:'Adaptable' },
+          { title:'Trekking day', desc:'A route through one of the valleys or rings of Picos de Europa.', duration:'1 day (of 5)', level:'Adaptable' },
+          { title:'Canoeing day', desc:'Canoe down the Sella river, the same route as the famous Descenso Internacional del Sella.', duration:'1 day (of 5)', level:'Beginner' },
+          { title:'Via ferrata day', desc:'The Caín or Poncebos via ferrata, next to the Cares gorge.', duration:'1 day (of 5)', level:'Adaptable' }
+        ] } },
+      { id:'grupos',          title:'Groups & Corporate',        badge:'Groups',        description:'Team building, celebrations or friends\' getaways. Personalised multi-adventure experiences for groups of up to 12 people in unique natural settings.', duration:'Custom', difficulty:'Adaptable', season:'Year-round',
         options: [
           { title:'Multi-adventure team building', desc:'Team activities designed to strengthen group cohesion.', duration:'Tailor-made', level:'Adaptable' },
           { title:'Stag & hen parties', desc:'A day of adventure and adrenaline to celebrate in style.', duration:'Tailor-made', level:'Adaptable' },
@@ -322,24 +338,26 @@ window.TRANSLATIONS = {
           { title:'Loopbruggen van de Vero (Alquézar)', desc:'Een gezinsvriendelijke wandeling over loopbruggen boven de kloof, met een bezoek aan het middeleeuwse dorp.', duration:'Halve dag', level:'Beginner' },
           { title:'Trektocht in Ordesa', desc:'Wandeling naar de Cola de Caballo-waterval door het gletsjerdal van het Nationaal Park Ordesa.', duration:'Hele dag', level:'Gemiddeld' },
           { title:'Ibón de Respomuso', desc:'Beklimming door de vallei van Tena naar een van de meest spectaculaire gletsjermeren van de Aragonese Pyreneeën, met het stuwmeer en 3.000 m-toppen op de achtergrond.', duration:'Hele dag', level:'Gemiddeld-gevorderd' },
+          { title:'Ibón de Plan (Basa de la Mora)', desc:'Wandeling naar een gletsjermeer op 1.910 m in de vallei van Chistau, door dennenbos en alpenweide — de legende wil dat een Moorse prinses in de wateren verdronk.', duration:'Hele dag', level:'Gemiddeld' },
           { title:'Beklimming van een 3000 m-top', desc:'Hooggebergtedag met vertrek bij zonsopgang. Goede fysieke conditie vereist.', duration:'Hele dag', level:'Gevorderd' }
         ], picos: [
           { title:'Vindio-ring', desc:'De toegankelijkste versie van de grote circulaire Picos de Europa-route — ideaal voor de hut-naar-hut ervaring zonder de zwaarste etappes. Meren van Covadonga, de hut van Vegarredonda en een overnachting in Vega de Ario, met de Naranjo de Bulnes afgetekend bij zonsopgang.', duration:'2–3 dagen / 1–2 nachten in hut', level:'Gemiddeld', highlights:['Overnachting in de hut van Vega de Ario met de Naranjo de Bulnes als achtergrond','Stop bij het uitzichtpunt van Ordiales, een van de meest gefotografeerde balkons van Picos','Hutreserveringen en bagagelogistiek door ons geregeld'] },
           { title:'Extremo-ring', desc:'De zwaarste, meest technische variant van de ring — voorbehouden aan wie de meest authentieke, wildste Picos de Europa zoekt. We nemen de kabelbaan van Fuente Dé om direct hoogte te winnen, steken de bergpas van Horcados Rojos over bij de hut Cabaña Verónica, op 2.325 m tegenover de Naranjo de Bulnes, en dalen af naar de hut van Collado Jermoso.', duration:'3–4 dagen / 2–3 nachten in hut', level:'Gevorderd', highlights:['Overnachting in de iconische hut Cabaña Verónica, aan de voet van de Naranjo de Bulnes','Beklimming met de kabelbaan van Fuente Dé inbegrepen in de routelogistiek','De hoogste, meest technische variant van de ring — voor wie al hooggebergte-ervaring heeft','Lokale operators die elke technische stap van de route kennen'] },
           { title:'Drie-Massieven-ring', desc:'De grote complete tocht: we doorkruisen alle drie de massieven van Picos de Europa in één hut-naar-hut route. Start in het Westelijk massief bij de meren van Covadonga, door het Centraal massief onder de Naranjo de Bulnes, en eindigend in het karst- en mijnbouwlandschap van het Oostelijk massief, in Ándara.', duration:'5–6 dagen / 4–5 nachten in hut', level:'Gevorderd', highlights:['De enige route die alle drie de massieven van Picos de Europa in één tocht verbindt','Overnachtingen in meerdere van de meest iconische hutten van het park','Volledige hut- en bagagelogistiek inbegrepen'] },
-          { title:'Cares-kloof — De Goddelijke Kloof', desc:'De beroemdste wandelroute van Spanje, en niet voor niets. Een pad uitgehakt in de rots tussen Poncebos en Caín dat zich 12 km lang boven de Cares-kloof slingert, met de rivier tientallen meters lager bruisend.', duration:'Hele dag', level:'Gemiddeld', highlights:['Georganiseerd vervoer tussen Poncebos en Caín — je loopt nooit hetzelfde pad twee keer','Met de hand uitgehouwen tunnels en loopbruggen boven de kloof','Stop in Caín om de lokale keuken te proeven voordat je terugkeert'] }
+          { title:'Cares-kloof — De Goddelijke Kloof', desc:'De beroemdste wandelroute van Spanje, en niet voor niets. Een pad uitgehakt in de rots tussen Poncebos en Caín dat zich 12 km lang boven de Cares-kloof slingert, met de rivier tientallen meters lager bruisend.', duration:'Hele dag', level:'Gemiddeld', highlights:['Georganiseerd vervoer tussen Poncebos en Caín — je loopt nooit hetzelfde pad twee keer','Met de hand uitgehouwen tunnels en loopbruggen boven de kloof','Stop in Caín om de lokale keuken te proeven voordat je terugkeert'] },
+          { title:'Beklimmingen van iconische toppen', desc:'Begeleide beklimmingen van enkele van de meest iconische toppen van Picos de Europa: de Torre de Cerredo (2.648 m, het hoogste punt van het massief), Peña Vieja (2.619 m, bereikbaar via de kabelbaan van Fuente Dé) of de Pico Tesorero (2.570 m), met uitzicht op de Naranjo de Bulnes, de Llambrión en de Peña Santa.', duration:'Hele dag', level:'Gemiddeld-gevorderd' }
         ] } },
       { id:'barranquismo',    title:'Canyoning',                    badge:'Meest populair', description:'Afdaling door canyons met abseilen, springen, natuurlijke glijbanen en kristalheldere poelen. Pure wateradrenaline in de mooiste canyons van de Pyreneeën.', duration:'1 dag', difficulty:'Gemiddeld', season:'Juni–September',
         zones: { pirineos: [
-          { title:'Canyoning voor beginners', desc:'Natuurlijke glijbanen, optionele sprongen en turquoise poelen in Guara.', duration:'Halve dag', level:'Beginner' },
+          { title:'Canyon van Barbaruens (beginners)', desc:'Natuurlijke glijbanen en kleine optionele sprongen in het onderste gedeelte van de Barbaruens-kloof, in de vallei van Benasque — ideaal voor families en eerste ervaringen in het water.', duration:'Halve dag', level:'Beginner' },
           { title:'Canyon van Peonera', desc:'Een van de meest fotogenieke afdalingen van Guara: opeenvolgende natuurlijke glijbanen en turquoise poelen in een smalle, lichte kloof.', duration:'Halve dag', level:'Gemiddeld' },
           { title:'Sportief canyoning', desc:'Abseilen tot 30 m door smalle kalksteenkloven.', duration:'Hele dag', level:'Gemiddeld' },
           { title:'Verticale canyon', desc:'Opeenvolgende watervallen en technische abseils voor ervaren groepen.', duration:'Hele dag', level:'Gevorderd' }
         ], picos: [
           { title:'Canyons van Liébana', desc:'Afdaling door kristalheldere waterkloven in de vallei van Liébana, aan de voet van Picos de Europa.', duration:'Halve dag', level:'Beginner' },
-          { title:'Kloof van Hermida', desc:'Een waterparcours door de indrukwekkende kloof tussen Cantabrië en Liébana.', duration:'Hele dag', level:'Gemiddeld' },
-          { title:'Canyon van Urdón (Tresviso)', desc:'Technische afdaling naast de oude mijnkabelbaan van Tresviso, in een van de meest afgelegen hoeken van Liébana.', duration:'Hele dag', level:'Gevorderd' },
-          { title:'Technische canyon van Áliva', desc:'Opeenvolgende abseils door een smalle kloof in het centrale massief.', duration:'Hele dag', level:'Gevorderd' }
+          { title:'Canyon van Rubó (La Molina)', desc:'Asturische canyon van niveau 1, perfect voor wie start met canyoning, met zachte glijbanen en rustige poelen.', duration:'Halve dag', level:'Beginner' },
+          { title:'Canyon van Vallegón', desc:'Asturische canyon van niveau 2, met abseils tot 22 m, glijbanen en optionele sprongen in een route van ongeveer 2 uur.', duration:'Halve dag', level:'Gemiddeld' },
+          { title:'Canyon van La Farfada (Valdeón, León)', desc:'Een van de toegestane canyoningzones binnen het Nationaal Park, in de Leonese vallei van Valdeón, met een technisch parcours tussen kalkstenen wanden.', duration:'Halve dag', level:'Gemiddeld' }
         ] } },
       { id:'escalada',        title:'Klimmen',                      badge:'Alle niveaus',  description:'Beginners- en gevorderdenklimmen op natuurlijke rotswanden in de Pyreneeën. Techniek, mentale kracht en pure adrenaline onder deskundige begeleiding. Aangepast van beginner tot gevorderd.', duration:'Halve dag of hele dag', difficulty:'Aangepast aan jouw niveau', season:'Lente–Herfst',
         zones: { pirineos: [
@@ -349,8 +367,8 @@ window.TRANSLATIONS = {
           { title:'Klimmen in Rodellar', desc:'Sportroutes in een van de grote kalksteenklimtempels van Europa.', duration:'Hele dag', level:'Gemiddeld' }
         ], picos: [
           { title:'Klimmen in Tornos (Arenas de Cabrales)', desc:'Beginnersroutes op kalksteen met uitzicht over de Cares-vallei.', duration:'Halve dag', level:'Beginner' },
-          { title:'Klassieke routes bij de Cares', desc:'Klimmen op gemiddeld niveau naast het legendarische kloofpad.', duration:'Hele dag', level:'Gemiddeld' },
-          { title:'Klimmen in het Ándara-massief', desc:'Kalkstenen kammen en torens van het oostelijke massief, in een wild karstlandschap dat veel minder druk is dan de rest van Picos.', duration:'Hele dag', level:'Gevorderd' },
+          { title:'Sportklimmen voor beginners (Bejes)', desc:'Goed uitgeruste sportroutes in de beginnerssector van Bejes, diep in Liébana, met klimmen van 15–20 m, perfect om te beginnen op echte rots.', duration:'Halve dag', level:'Beginner' },
+          { title:'Klimmen in Fuente Dé (met kabelbaan)', desc:'Neem de kabelbaan van Fuente Dé naar "El Cable" op 1.823 m en klim daarna makkelijke routes bij Horcados Rojos met zicht op het centrale massief.', duration:'Halve dag', level:'Gemiddeld' },
           { title:'Naranjo de Bulnes (Picu Urriellu)', desc:'De meest iconische top van Picos de Europa — een verticale kalkstenen toren herkenbaar vanuit half Spanje. Beklimming met overnachting in een hut aan de voet voordat je een van de meest historische wanden van het Spaanse klimmen aanpakt.', duration:'2 dagen / 1 nacht in hut', level:'Gevorderd', highlights:['Overnachting in een hut aan de voet van de toren voor de beklimming','Een van de meest historische wanden van het Spaanse klimmen','Alleen voor ervaren rots- en grotewandklimmers'] }
         ] } },
       { id:'viaferrata',      title:'Via Ferrata',                  badge:'Alle niveaus',  description:'Klim verticale wanden met stalen kabels, treden en leuningen. De spanning van klimmen met de veiligheid van altijd gezekerd zijn. Geen voorervaring nodig.', duration:'Halve dag of hele dag', difficulty:'Aangepast aan jouw niveau', season:'Lente–Herfst',
@@ -358,12 +376,21 @@ window.TRANSLATIONS = {
           { title:'Via ferrata — beginnersroute', desc:'Rotswanden met kabels en treden, met weids uitzicht over de vallei.', duration:'Halve dag', level:'Beginner' },
           { title:'Via ferrata van Lecina', desc:'Toegankelijke route boven de rivier de Vero, perfect om te beginnen, met open uitzicht over de Sierra de Guara.', duration:'Halve dag', level:'Beginner' },
           { title:'Via ferrata + klimmen', desc:'Combineer de via ferrata met een korte klimroute voor een extra uitdaging.', duration:'Hele dag', level:'Gemiddeld' },
-          { title:'Via ferrata van Añisclo', desc:'Duizelingwekkende route boven de Añisclo-kloof, met hangende voetbruggen.', duration:'Hele dag', level:'Gemiddeld' }
+          { title:'Via ferrata van Iserías', desc:'In Canfranc-Estación, Aragón-vallei, moeilijkheidsgraad K3+, met luchtige trajecten boven de vallei.', duration:'Halve dag', level:'Gemiddeld-gevorderd' },
+          { title:'Via ferrata El Escuacho', desc:'In Escarrilla, vallei van Tena, met progressieve sectoren K1/K2, K3 en K4 — jij kiest hoe ver je gaat.', duration:'Halve dag', level:'Gemiddeld-gevorderd' },
+          { title:'Via ferrata van Escarrilla (K1)', desc:'Korte, beveiligde route van zo\'n 50 m in Escarrilla, ideaal voor kinderen en eerste via-ferrata-ervaringen.', duration:'1 uur', level:'Beginner' },
+          { title:'Via ferrata van Refogons', desc:'In Campo, vallei van de Ésera, korte maar verticale route met overhangen en een Tibetaanse brug over een grot. Moeilijkheidsgraad K4.', duration:'Halve dag', level:'Gevorderd' }
         ], picos: [
           { title:'Via ferrata van Caín', desc:'Uitgeruste route naast de kloof van Cares, geschikt voor beginners.', duration:'Halve dag', level:'Beginner' },
           { title:'Via ferrata van Poncebos', desc:'Uitgeruste trajecten precies waar de Cares-route begint, met uitzicht op de kloof vanaf de eerste sport.', duration:'Halve dag', level:'Gemiddeld' },
           { title:'Via ferrata van Tornos', desc:'Trajecten met kabels en hangbruggen over de vallei.', duration:'Halve dag', level:'Gemiddeld' },
-          { title:'Via ferrata van Camarmeña', desc:'Route met rechtstreeks uitzicht op de Naranjo de Bulnes.', duration:'Hele dag', level:'Gemiddeld' }
+          { title:'Via ferrata van Camarmeña', desc:'Route met rechtstreeks uitzicht op de Naranjo de Bulnes.', duration:'Hele dag', level:'Gemiddeld' },
+          { title:'Via ferrata van la Hermida', desc:'Een van de vier uitgeruste routes in de kloof van la Hermida, tussen Panes en Potes, met verticale trajecten boven de rivier de Deva.', duration:'Halve dag', level:'Gemiddeld-gevorderd' },
+          { title:'Combi: drie via ferratas op één dag (La Hermida)', desc:'Combineer de drie toegankelijkste routes van de kloof — El Milar, Escalera al Cielo en La Hermida — in één dag zonder te stoppen.', duration:'Hele dag', level:'Gemiddeld-gevorderd' },
+          { title:'Peñarruscos (K6)', desc:'De zwaarste route van de kloof van la Hermida — alleen voor wie al ervaring heeft met veeleisende via ferratas.', duration:'Halve dag', level:'Gevorderd' },
+          { title:'Via ferrata van Camaleño (K4)', desc:'Ook bekend als "Los Llanos", met sectoren K2, K3 en K4, een Tibetaanse brug en zo\'n 70 m hoogteverschil.', duration:'Halve dag', level:'Gemiddeld-gevorderd' },
+          { title:'Via ferrata van Valdeón', desc:'Bij het Mirador del Tombo, in Cordiñanes de Valdeón — de eerste via ferrata ooit gebouwd binnen het Nationaal Park Picos de Europa.', duration:'Halve dag', level:'Gemiddeld' },
+          { title:'Via ferrata Vidosa', desc:'Bij Arriondas, in Asturië, een van de bekendste via ferratas van de streek, met goede toegang en uitzicht op de vallei.', duration:'Halve dag', level:'Gemiddeld' }
         ] } },
       { id:'raquetas',        title:'Sneeuwschoenen & Skitochten',  badge:'Winter',       description:'De stilte van de besneeuwde berg. Sneeuwschoenroutes of skitoertochten om de Pyrenese winter op zijn best te beleven.', duration:'1–5 dagen', difficulty:'Laag–Hoog', season:'December–Maart',
         zones: { pirineos: [
@@ -375,23 +402,28 @@ window.TRANSLATIONS = {
           { title:'Sneeuwschoenwandelen naar de meren van Covadonga', desc:'Rustige winterroute naar de besneeuwde meren, geschikt voor het hele gezin.', duration:'1 dag', level:'Makkelijk' },
           { title:'Sneeuwschoenwandelen naar het uitzichtpunt van Ordiales', desc:'Beklimming vanuit Sotres naar een van de meest spectaculaire besneeuwde balkons van Picos, tegenover de Naranjo de Bulnes.', duration:'1 dag', level:'Gemiddeld' },
           { title:'Besneeuwde tocht naar Fuente Dé', desc:'Beklimming naar het uitzichtpunt van de Kabelbaan met het besneeuwde centrale massief op de achtergrond.', duration:'1 dag', level:'Gemiddeld' },
-          { title:'Meerdaagse tocht door de drie massieven', desc:'Hooggelegen route met overnachtingen in berghutten, dwars door de drie massieven van Picos.', duration:'3–4 dagen', level:'Gevorderd' }
+          { title:'Sneeuwschoenwandelen in de vallei van Valdeón (León)', desc:'Rondwandeling vanuit Posada de Valdeón via Santa Marina de Valdeón naar de bronnen van Torones en Los Cornijales, met uitzicht op het Westelijk Massief en de torens van Salinas en Friero.', duration:'1 dag', level:'Gemiddeld' }
         ] } },
       { id:'barranquismo-guara', title:'Canyoningweek',            badge:'Sierra de Guara', description:'Een volledige week in Sierra de Guara en de Aragonese Pyreneeën. Afdaling van de legendarische Mascún-canyon, Añisclo, Gorgol en meer. Verblijf, gids en uitrusting inbegrepen.', duration:'5–7 dagen', difficulty:'Gemiddeld–Hoog', season:'Juni–September',
         options: [
-          { title:'Mascún-kloof', desc:'De meest iconische kloof van Guara: abseilen, poelen en glijbanen in een spectaculaire omgeving.', duration:'1 dag (binnen de week)', level:'Gemiddeld' },
-          { title:'Añisclo-kloof', desc:'Een diepe kloof in het hart van Ordesa, met kristalheldere poelen.', duration:'1 dag (binnen de week)', level:'Gemiddeld–gevorderd' },
-          { title:'Gorgol-kloof', desc:'Een technische afdaling met opeenvolgende abseils, ideaal voor ervaren groepen.', duration:'1 dag (binnen de week)', level:'Gevorderd' }
+          { title:'Week in de Pyreneeën & Sierra de Guara', desc:'Een volledige week met afdalingen in de beste kloven van de Aragonese Pyreneeën en Sierra de Guara, met verblijf, gids en uitrusting inbegrepen. We sturen je de kloofselectie op basis van het niveau van de groep.', duration:'5–7 dagen', level:'Gemiddeld-hoog' },
+          { title:'Week in Picos de Europa', desc:'Een week canyoning door Asturië, Cantabrië en León, met de interessantste kloven rond Picos de Europa, afhankelijk van het seizoen en het niveau van de groep.', duration:'5–7 dagen', level:'Gemiddeld-hoog' }
         ] },
       { id:'multiaventura',   title:'Multiaventura Week',           badge:'5 dagen · 5 activiteiten', description:'Vijf dagen, vijf avonturen. Eén dag dalen we een canyon af met abseilen en poelen. De volgende dag klimmen we een rotswand. We trekken over hooggelegen paden, raften over een rivier en trotseren een via ferrata. Jij kiest de combinatie — ik regel alles.', duration:'5 dagen', difficulty:'Aanpasbaar', season:'Lente–Herfst',
-        options: [
+        zones: { pirineos: [
           { title:'Canyoningdag', desc:'Abseilen, sprongen en poelen in een van de kloven van Guara.', duration:'1 dag (van de 5)', level:'Gemiddeld' },
           { title:'Klimdag', desc:'Kennismaking of verdieping op natuurlijke rotsroutes.', duration:'1 dag (van de 5)', level:'Aanpasbaar' },
           { title:'Trekkingdag', desc:'Wandelroute door de valleien of toppen van de Pyreneeën.', duration:'1 dag (van de 5)', level:'Aanpasbaar' },
           { title:'Raftingdag', desc:'Raften over de stroomversnellingen van de Gállego.', duration:'1 dag (van de 5)', level:'Beginner' },
           { title:'Via-ferratadag', desc:'Beveiligde beklimming van een rotswand met kabels en treden.', duration:'1 dag (van de 5)', level:'Aanpasbaar' }
-        ] },
-      { id:'grupos',          title:'Groepen & Bedrijven',          badge:'Groepen',      description:'Teambuilding, feesten of vriendenuittapjes. Gepersonaliseerde avontuurlijke ervaringen voor groepen tot 12 personen in unieke natuurgebieden.', duration:'Op maat', difficulty:'Aanpasbaar', season:'Het hele jaar',
+        ], picos: [
+          { title:'Canyoningdag', desc:'Afdaling in een van de kloven van Liébana, aan de voet van Picos de Europa.', duration:'1 dag (van de 5)', level:'Gemiddeld' },
+          { title:'Klimdag', desc:'Klimmen in Tornos (Arenas de Cabrales) of rond Fuente Dé.', duration:'1 dag (van de 5)', level:'Aanpasbaar' },
+          { title:'Trekkingdag', desc:'Route door een van de valleien of ringen van Picos de Europa.', duration:'1 dag (van de 5)', level:'Aanpasbaar' },
+          { title:'Kanodag', desc:'Kanovaren op de rivier de Sella, dezelfde route als de beroemde Descenso Internacional del Sella.', duration:'1 dag (van de 5)', level:'Beginner' },
+          { title:'Via-ferratadag', desc:'Via ferrata van Caín of Poncebos, naast de kloof van Cares.', duration:'1 dag (van de 5)', level:'Aanpasbaar' }
+        ] } },
+      { id:'grupos',          title:'Groepen & Bedrijven',         badge:'Groepen',      description:'Teambuilding, feesten of vriendenuittapjes. Gepersonaliseerde avontuurlijke ervaringen voor groepen tot 12 personen in unieke natuurgebieden.', duration:'Op maat', difficulty:'Aanpasbaar', season:'Het hele jaar',
         options: [
           { title:'Multi-avontuur teambuilding', desc:'Teamactiviteiten om de groepscohesie te versterken.', duration:'Op maat', level:'Aanpasbaar' },
           { title:'Vrijgezellenfeest', desc:'Een dag vol avontuur en adrenaline om in stijl te vieren.', duration:'Op maat', level:'Aanpasbaar' },
@@ -484,24 +516,26 @@ window.TRANSLATIONS = {
           { title:'Passerelles du Vero (Alquézar)', desc:'Balade familiale sur des passerelles au-dessus du canyon, avec visite du village médiéval.', duration:'Demi-journée', level:'Débutant' },
           { title:'Randonnée à Ordesa', desc:'Randonnée jusqu\'à la cascade de la Cola de Caballo dans la vallée glaciaire du parc national d\'Ordesa.', duration:'Journée complète', level:'Niveau intermédiaire' },
           { title:'Ibón de Respomuso', desc:'Montée dans la vallée de Tena jusqu\'à l\'un des lacs glaciaires les plus spectaculaires des Pyrénées aragonaises, avec son barrage et des sommets de plus de 3 000 m en toile de fond.', duration:'Journée complète', level:'Niveau intermédiaire-avancé' },
+          { title:'Ibón de Plan (Basa de la Mora)', desc:'Randonnée jusqu\'à un lac glaciaire à 1 910 m dans la vallée de Chistau, à travers forêt de pins et prairie alpine — la légende locale raconte qu\'une princesse mauresque s\'y est noyée.', duration:'Journée complète', level:'Niveau intermédiaire' },
           { title:'Ascension d\'un sommet de 3 000 m', desc:'Journée de haute montagne avec départ à l\'aube. Bonne condition physique requise.', duration:'Journée complète', level:'Avancé' }
         ], picos: [
           { title:'Anneau Vindio', desc:'La version la plus accessible du grand itinéraire circulaire des Picos de Europa — idéale pour vivre l\'expérience de refuge en refuge sans affronter les étapes les plus exigeantes. Lacs de Covadonga, refuge de Vegarredonda et nuit à Vega de Ario, avec le Naranjo de Bulnes qui se découpe à l\'aube.', duration:'2–3 jours / 1–2 nuits en refuge', level:'Niveau intermédiaire', highlights:['Nuit au refuge de Vega de Ario avec le Naranjo de Bulnes en toile de fond','Halte au belvédère d\'Ordiales, l\'un des balcons les plus photographiés des Picos','Réservations de refuge et logistique des bagages gérées par nos soins'] },
           { title:'Anneau Extremo', desc:'La variante la plus dure et la plus technique de l\'anneau — réservée à ceux qui recherchent les Picos de Europa les plus authentiques et les plus sauvages. Téléphérique de Fuente Dé pour prendre de l\'altitude dès le premier pas, traversée du col de Horcados Rojos près du refuge Cabaña Verónica, perché à 2 325 m face au Naranjo de Bulnes, puis descente vers le refuge de Collado Jermoso.', duration:'3–4 jours / 2–3 nuits en refuge', level:'Avancé', highlights:['Nuit au refuge mythique de Cabaña Verónica, au pied du Naranjo de Bulnes','Montée en téléphérique depuis Fuente Dé incluse dans la logistique de l\'itinéraire','La variante la plus haute et la plus technique de l\'anneau — pour ceux qui ont déjà l\'expérience de la haute montagne','Des opérateurs locaux qui connaissent chaque passage technique du parcours'] },
           { title:'Anneau des Trois Massifs', desc:'La grande traversée complète : nous traversons les trois massifs des Picos de Europa en un seul itinéraire, de refuge en refuge. Départ dans le massif Occidental près des lacs de Covadonga, traversée du massif Central sous le Naranjo de Bulnes, et arrivée dans le paysage karstique et minier du massif Oriental, à Ándara.', duration:'5–6 jours / 4–5 nuits en refuge', level:'Avancé', highlights:['Le seul itinéraire reliant les trois massifs des Picos de Europa en une seule traversée','Nuits dans plusieurs des refuges les plus emblématiques du parc','Logistique complète des refuges et du transfert des bagages incluse'] },
-          { title:'Route du Cares — La Gorge Divine', desc:'L\'itinéraire de randonnée le plus célèbre d\'Espagne, et pour cause. Un sentier taillé dans la roche entre Poncebos et Caín qui serpente au-dessus des gorges du Cares sur 12 km, la rivière grondant des dizaines de mètres plus bas.', duration:'Journée complète', level:'Niveau intermédiaire', highlights:['Transfert organisé entre Poncebos et Caín — vous ne refaites jamais le même chemin','Tunnels creusés à la main et passerelles suspendues au-dessus du canyon','Halte à Caín pour goûter la cuisine locale avant le retour'] }
+          { title:'Route du Cares — La Gorge Divine', desc:'L\'itinéraire de randonnée le plus célèbre d\'Espagne, et pour cause. Un sentier taillé dans la roche entre Poncebos et Caín qui serpente au-dessus des gorges du Cares sur 12 km, la rivière grondant des dizaines de mètres plus bas.', duration:'Journée complète', level:'Niveau intermédiaire', highlights:['Transfert organisé entre Poncebos et Caín — vous ne refaites jamais le même chemin','Tunnels creusés à la main et passerelles suspendues au-dessus du canyon','Halte à Caín pour goûter la cuisine locale avant le retour'] },
+          { title:'Ascensions de sommets emblématiques', desc:'Ascensions guidées de quelques-uns des sommets les plus emblématiques des Picos de Europa : la Torre de Cerredo (2 648 m, le point culminant du massif), Peña Vieja (2 619 m, accessible depuis le téléphérique de Fuente Dé) ou le Pico Tesorero (2 570 m), avec vue sur le Naranjo de Bulnes, le Llambrión et la Peña Santa.', duration:'Journée complète', level:'Niveau intermédiaire-avancé' }
         ] } },
       { id:'barranquismo',    title:'Canyoning',                    badge:'Le plus populaire', description:'Descente de canyons avec rappels, sauts, toboggans naturels et bassins d\'eau cristalline. L\'adrénaline de l\'eau à l\'état pur dans les meilleurs canyons des Pyrénées.', duration:'1 jour', difficulty:'Moyen', season:'Juin–Septembre',
         zones: { pirineos: [
-          { title:'Canyoning découverte', desc:'Toboggans naturels, sauts facultatifs et vasques turquoise à Guara.', duration:'Demi-journée', level:'Débutant' },
+          { title:'Canyon de Barbaruens (découverte)', desc:'Toboggans naturels et petits sauts facultatifs dans la partie basse du canyon de Barbaruens, dans la vallée de Benasque — idéal pour les familles et les premières expériences dans l\'eau.', duration:'Demi-journée', level:'Débutant' },
           { title:'Canyon de Peonera', desc:'L\'une des descentes les plus photogéniques de Guara : toboggans naturels enchaînés et vasques turquoise dans un canyon étroit et lumineux.', duration:'Demi-journée', level:'Niveau intermédiaire' },
           { title:'Canyoning sportif', desc:'Rappels jusqu\'à 30 m dans des gorges calcaires étroites.', duration:'Journée complète', level:'Niveau intermédiaire' },
           { title:'Canyon vertical', desc:'Cascades enchaînées et rappels techniques pour groupes expérimentés.', duration:'Journée complète', level:'Avancé' }
         ], picos: [
           { title:'Canyons de Liébana', desc:'Descente de canyons aux eaux cristallines dans la vallée de Liébana, au pied des Picos de Europa.', duration:'Demi-journée', level:'Débutant' },
-          { title:'Gorge de la Hermida', desc:'Parcours aquatique à travers l\'impressionnante gorge entre la Cantabrie et la Liébana.', duration:'Journée complète', level:'Niveau intermédiaire' },
-          { title:'Canyon de l\'Urdón (Tresviso)', desc:'Descente technique au bord de l\'ancien téléphérique minier de Tresviso, dans l\'un des recoins les plus reculés de la Liébana.', duration:'Journée complète', level:'Avancé' },
-          { title:'Canyon technique d\'Áliva', desc:'Rappels enchaînés dans un canyon étroit du massif central.', duration:'Journée complète', level:'Avancé' }
+          { title:'Canyon de Rubó (La Molina)', desc:'Canyon asturien de niveau 1, parfait pour une première expérience de canyoning, avec toboggans doux et vasques calmes.', duration:'Demi-journée', level:'Débutant' },
+          { title:'Canyon de Vallegón', desc:'Canyon asturien de niveau 2, avec des rappels jusqu\'à 22 m, toboggans et sauts facultatifs sur un parcours d\'environ 2 heures.', duration:'Demi-journée', level:'Niveau intermédiaire' },
+          { title:'Canyon de La Farfada (Valdeón, León)', desc:'L\'une des zones de canyoning autorisées au sein du Parc National, dans la vallée léonaise de Valdeón, avec un parcours technique entre parois calcaires.', duration:'Demi-journée', level:'Niveau intermédiaire' }
         ] } },
       { id:'escalada',        title:'Escalade en Rocher',           badge:'Tous niveaux',  description:'Initiation et perfectionnement sur des parois naturelles dans les Pyrénées. Technique, force mentale et adrénaline pure sous supervision experte. Adapté du débutant à l\'avancé.', duration:'Demi-journée ou journée', difficulty:'Adapté à votre niveau', season:'Printemps–Automne',
         zones: { pirineos: [
@@ -511,8 +545,8 @@ window.TRANSLATIONS = {
           { title:'Escalade à Rodellar', desc:'Voies sportives dans l\'un des grands temples de l\'escalade calcaire en Europe.', duration:'Journée complète', level:'Niveau intermédiaire' }
         ], picos: [
           { title:'Escalade à Tornos (Arenas de Cabrales)', desc:'Voies d\'initiation sur calcaire avec vue sur la vallée du Cares.', duration:'Demi-journée', level:'Débutant' },
-          { title:'Voies classiques près du Cares', desc:'Escalade de niveau intermédiaire à côté du sentier légendaire des gorges.', duration:'Journée complète', level:'Niveau intermédiaire' },
-          { title:'Escalade dans le massif d\'Ándara', desc:'Crêtes et tours calcaires du massif oriental, dans un cadre karstique sauvage bien moins fréquenté que le reste des Picos.', duration:'Journée complète', level:'Avancé' },
+          { title:'Escalade sportive initiation (Bejes)', desc:'Voies sportives bien équipées dans le secteur découverte de Bejes, en plein cœur de la Liébana, avec des longueurs de 15–20 m idéales pour débuter sur rocher.', duration:'Demi-journée', level:'Débutant' },
+          { title:'Escalade à Fuente Dé (avec téléphérique)', desc:'Montée en téléphérique jusqu\'à "El Cable", à 1 823 m, puis escalade de voies faciles près de Horcados Rojos avec le massif central en vue.', duration:'Demi-journée', level:'Niveau intermédiaire' },
           { title:'Naranjo de Bulnes (Picu Urriellu)', desc:'Le sommet le plus emblématique des Picos de Europa — une tour calcaire verticale reconnaissable depuis la moitié de l\'Espagne. Ascension avec nuit en refuge à son pied avant d\'attaquer l\'une des parois les plus chargées d\'histoire de l\'escalade espagnole.', duration:'2 jours / 1 nuit en refuge', level:'Avancé', highlights:['Nuit en refuge au pied de la tour avant l\'ascension','L\'une des parois les plus chargées d\'histoire de l\'escalade espagnole','Réservé aux grimpeurs expérimentés en rocher et grandes voies'] }
         ] } },
       { id:'viaferrata',      title:'Via Ferrata',                  badge:'Tous niveaux',  description:'Grimpez des parois verticales équipées de câbles en acier, d\'échelons et de mains courantes. Le frisson de l\'escalade avec la sécurité d\'être toujours assuré. Aucune expérience préalable requise.', duration:'Demi-journée ou journée', difficulty:'Adapté à votre niveau', season:'Printemps–Automne',
@@ -520,12 +554,21 @@ window.TRANSLATIONS = {
           { title:'Via ferrata — parcours découverte', desc:'Parois équipées de câbles et d\'échelons, vue dégagée sur la vallée.', duration:'Demi-journée', level:'Débutant' },
           { title:'Via ferrata de Lecina', desc:'Parcours accessible au-dessus de la rivière Vero, parfait pour débuter, avec une vue dégagée sur la Sierra de Guara.', duration:'Demi-journée', level:'Débutant' },
           { title:'Via ferrata + escalade', desc:'Associez la via ferrata à une courte voie d\'escalade pour monter en difficulté.', duration:'Journée complète', level:'Niveau intermédiaire' },
-          { title:'Via ferrata d\'Añisclo', desc:'Parcours vertigineux au-dessus du canyon d\'Añisclo, avec passerelles suspendues.', duration:'Journée complète', level:'Niveau intermédiaire' }
+          { title:'Via ferrata d\'Iserías', desc:'À Canfranc-Estación, vallée de l\'Aragón, difficulté K3+, avec des passages aériens au-dessus de la vallée.', duration:'Demi-journée', level:'Niveau intermédiaire-avancé' },
+          { title:'Via ferrata El Escuacho', desc:'À Escarrilla, vallée de Tena, avec des secteurs progressifs K1/K2, K3 et K4 — vous choisissez jusqu\'où aller.', duration:'Demi-journée', level:'Niveau intermédiaire-avancé' },
+          { title:'Via ferrata d\'Escarrilla (K1)', desc:'Parcours court et sécurisé d\'environ 50 m à Escarrilla, idéal pour les enfants et une première expérience de via ferrata.', duration:'1 heure', level:'Débutant' },
+          { title:'Via ferrata de Refogons', desc:'À Campo, vallée de l\'Ésera, parcours court mais vertical avec dévers et un pont tibétain au-dessus d\'une grotte. Difficulté K4.', duration:'Demi-journée', level:'Avancé' }
         ], picos: [
           { title:'Via ferrata de Caín', desc:'Parcours équipé à côté de la gorge du Cares, adapté aux débutants.', duration:'Demi-journée', level:'Débutant' },
           { title:'Via ferrata de Poncebos', desc:'Tronçons équipés juste au départ de la route du Cares, avec vue sur les gorges dès le premier échelon.', duration:'Demi-journée', level:'Niveau intermédiaire' },
           { title:'Via ferrata de Tornos', desc:'Tronçons équipés de câbles et de ponts suspendus au-dessus de la vallée.', duration:'Demi-journée', level:'Niveau intermédiaire' },
-          { title:'Via ferrata de Camarmeña', desc:'Parcours avec vue directe sur le Naranjo de Bulnes.', duration:'Journée complète', level:'Niveau intermédiaire' }
+          { title:'Via ferrata de Camarmeña', desc:'Parcours avec vue directe sur le Naranjo de Bulnes.', duration:'Journée complète', level:'Niveau intermédiaire' },
+          { title:'Via ferrata de la Hermida', desc:'L\'une des quatre voies équipées de la gorge de la Hermida, entre Panes et Potes, avec des passages verticaux au-dessus du Deva.', duration:'Demi-journée', level:'Niveau intermédiaire-avancé' },
+          { title:'Combiné : trois via ferratas en une journée (La Hermida)', desc:'Enchaînez les trois voies les plus accessibles de la gorge — El Milar, Escalera al Cielo et La Hermida — en une seule journée sans vous arrêter.', duration:'Journée complète', level:'Niveau intermédiaire-avancé' },
+          { title:'Peñarruscos (K6)', desc:'La voie la plus dure de la gorge de la Hermida — réservée à ceux qui ont déjà l\'expérience des via ferratas exigeantes.', duration:'Demi-journée', level:'Avancé' },
+          { title:'Via ferrata de Camaleño (K4)', desc:'Également appelée "Los Llanos", avec des secteurs K2, K3 et K4, un pont tibétain et environ 70 m de dénivelé.', duration:'Demi-journée', level:'Niveau intermédiaire-avancé' },
+          { title:'Via ferrata de Valdeón', desc:'Près du Mirador del Tombo, à Cordiñanes de Valdeón — la toute première via ferrata construite à l\'intérieur du Parc National des Picos de Europa.', duration:'Demi-journée', level:'Niveau intermédiaire' },
+          { title:'Via ferrata Vidosa', desc:'Près d\'Arriondas, dans les Asturies, l\'une des via ferratas les plus connues de la région, avec un bon accès et vue sur la vallée.', duration:'Demi-journée', level:'Niveau intermédiaire' }
         ] } },
       { id:'raquetas',        title:'Raquettes & Ski de Randonnée', badge:'Hiver',         description:'Le silence de la montagne enneigée. Itinéraires en raquettes ou ski de randonnée pour vivre l\'hiver pyrénéen dans toute sa splendeur.', duration:'1–5 jours', difficulty:'Faible–Élevé', season:'Décembre–Mars',
         zones: { pirineos: [
@@ -537,23 +580,28 @@ window.TRANSLATIONS = {
           { title:'Raquettes jusqu\'aux lacs de Covadonga', desc:'Balade hivernale tranquille jusqu\'aux lacs enneigés, adaptée à toute la famille.', duration:'1 jour', level:'Facile' },
           { title:'Raquettes jusqu\'au belvédère d\'Ordiales', desc:'Montée depuis Sotres jusqu\'à l\'un des balcons enneigés les plus spectaculaires des Picos, face au Naranjo de Bulnes.', duration:'1 jour', level:'Niveau intermédiaire' },
           { title:'Traversée enneigée jusqu\'à Fuente Dé', desc:'Montée jusqu\'au belvédère du téléphérique avec le massif central enneigé en toile de fond.', duration:'1 jour', level:'Niveau intermédiaire' },
-          { title:'Raid de plusieurs jours à travers les trois massifs', desc:'Itinéraire d\'altitude en refuge, traversant les trois massifs des Picos.', duration:'3–4 jours', level:'Avancé' }
+          { title:'Raquettes dans la vallée de Valdeón (León)', desc:'Boucle depuis Posada de Valdeón via Santa Marina de Valdeón jusqu\'aux sources de Torones et Los Cornijales, avec vue sur le Massif Occidental et les tours de Salinas et Friero.', duration:'1 jour', level:'Niveau intermédiaire' }
         ] } },
       { id:'barranquismo-guara', title:'Semaine Canyoning',        badge:'Sierra de Guara', description:'Une semaine complète dans la Sierra de Guara et les Pyrénées aragonaises. Descente du mythique canyon du Mascún, Añisclo, Gorgol et plus. Hébergement, guide et équipement inclus.', duration:'5–7 jours', difficulty:'Moyen–Élevé', season:'Juin–Septembre',
         options: [
-          { title:'Canyon du Mascún', desc:'Le canyon le plus emblématique de Guara : rappels, vasques et toboggans dans un cadre spectaculaire.', duration:'1 jour (dans la semaine)', level:'Niveau intermédiaire' },
-          { title:'Canyon d\'Añisclo', desc:'Gorge profonde au cœur d\'Ordesa, avec des vasques d\'eau cristalline.', duration:'1 jour (dans la semaine)', level:'Niveau intermédiaire à avancé' },
-          { title:'Canyon du Gorgol', desc:'Descente technique avec rappels enchaînés, idéale pour groupes expérimentés.', duration:'1 jour (dans la semaine)', level:'Avancé' }
+          { title:'Semaine dans les Pyrénées & Sierra de Guara', desc:'Une semaine complète à descendre les meilleurs canyons des Pyrénées aragonaises et de la Sierra de Guara, hébergement, guide et équipement inclus. Nous vous envoyons la sélection de canyons selon le niveau du groupe.', duration:'5–7 jours', level:'Moyen-élevé' },
+          { title:'Semaine dans les Picos de Europa', desc:'Une semaine de canyoning entre Asturies, Cantabrie et León, combinant les canyons les plus intéressants autour des Picos de Europa selon la saison et le niveau du groupe.', duration:'5–7 jours', level:'Moyen-élevé' }
         ] },
       { id:'multiaventura',   title:'Semaine Multi-Aventure',       badge:'5 jours · 5 activités', description:'Cinq jours, cinq aventures. Un jour nous descendons un canyon avec rappels et bassins. Le lendemain nous grimpons une paroi rocheuse. Nous randonnons sur des sentiers d\'altitude, descendons une rivière en rafting et parcourons une via ferrata. Vous choisissez la combinaison — je m\'occupe de tout.', duration:'5 jours', difficulty:'Adaptable', season:'Printemps–Automne',
-        options: [
+        zones: { pirineos: [
           { title:'Journée canyoning', desc:'Rappels, sauts et vasques dans l\'un des canyons de Guara.', duration:'1 jour (sur 5)', level:'Niveau intermédiaire' },
           { title:'Journée escalade', desc:'Initiation ou perfectionnement sur des voies rocheuses naturelles.', duration:'1 jour (sur 5)', level:'Adaptable' },
           { title:'Journée randonnée', desc:'Itinéraire de randonnée dans les vallées ou sommets des Pyrénées.', duration:'1 jour (sur 5)', level:'Adaptable' },
           { title:'Journée rafting', desc:'Descente des rapides de la rivière Gállego en raft.', duration:'1 jour (sur 5)', level:'Débutant' },
           { title:'Journée via ferrata', desc:'Ascension sécurisée d\'une paroi équipée de câbles et d\'échelons.', duration:'1 jour (sur 5)', level:'Adaptable' }
-        ] },
-      { id:'grupos',          title:'Groupes & Entreprises',        badge:'Groupes',       description:'Team building, fêtes ou escapades entre amis. Expériences multi-aventure personnalisées pour des groupes jusqu\'à 12 personnes dans des cadres naturels uniques.', duration:'Sur mesure', difficulty:'Adaptable', season:'Toute l\'année',
+        ], picos: [
+          { title:'Journée canyoning', desc:'Descente de l\'un des canyons de Liébana, au pied des Picos de Europa.', duration:'1 jour (sur 5)', level:'Niveau intermédiaire' },
+          { title:'Journée escalade', desc:'Escalade à Tornos (Arenas de Cabrales) ou autour de Fuente Dé.', duration:'1 jour (sur 5)', level:'Adaptable' },
+          { title:'Journée randonnée', desc:'Itinéraire dans l\'une des vallées ou anneaux des Picos de Europa.', duration:'1 jour (sur 5)', level:'Adaptable' },
+          { title:'Journée canoë', desc:'Descente en canoë sur le fleuve Sella, le même parcours que le célèbre Descenso Internacional del Sella.', duration:'1 jour (sur 5)', level:'Débutant' },
+          { title:'Journée via ferrata', desc:'Via ferrata de Caín ou de Poncebos, à côté de la gorge du Cares.', duration:'1 jour (sur 5)', level:'Adaptable' }
+        ] } },
+      { id:'grupos',          title:'Groupes & Entreprises',       badge:'Groupes',       description:'Team building, fêtes ou escapades entre amis. Expériences multi-aventure personnalisées pour des groupes jusqu\'à 12 personnes dans des cadres naturels uniques.', duration:'Sur mesure', difficulty:'Adaptable', season:'Toute l\'année',
         options: [
           { title:'Team building multiaventure', desc:'Activités d\'équipe conçues pour renforcer la cohésion du groupe.', duration:'Sur mesure', level:'Adaptable' },
           { title:'Enterrement de vie de garçon/jeune fille', desc:'Une journée d\'aventure et d\'adrénaline pour célébrer en grand.', duration:'Sur mesure', level:'Adaptable' },

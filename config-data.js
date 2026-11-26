@@ -73,6 +73,7 @@ window.SITE_CONFIG = {
           { "title": "Pasarelas del río Vero (Alquézar)", "desc": "Paseo familiar por pasarelas colgadas sobre el cañón, con visita al pueblo medieval.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Trekking en Ordesa", "desc": "Ruta hasta la Cola de Caballo por el valle glaciar del Parque Nacional de Ordesa.", "duration": "Día completo", "level": "Nivel medio" },
           { "title": "Ibón de Respomuso", "desc": "Ascenso por el valle de Tena hasta uno de los lagos glaciares más espectaculares del Pirineo aragonés, con el embalse y las cumbres de más de 3.000 m como telón de fondo.", "duration": "Día completo", "level": "Nivel medio-alto" },
+          { "title": "Ibón de Plan (Basa de la Mora)", "desc": "Ruta hasta un lago glaciar a 1.910 m en el valle de Chistau, entre bosque de pino y prado alpino — la leyenda local cuenta que en sus aguas se ahogó una princesa mora.", "duration": "Día completo", "level": "Nivel medio" },
           { "title": "Ascensión a una cumbre de 3.000 m", "desc": "Jornada de alta montaña con salida al amanecer. Requiere buena forma física.", "duration": "Día completo", "level": "Avanzado" }
         ],
         "picos": [
@@ -120,6 +121,12 @@ window.SITE_CONFIG = {
               "Túneles excavados a mano y pasarelas colgadas sobre el cañón",
               "Parada en Caín para probar la gastronomía local antes de volver"
             ]
+          },
+          {
+            "title": "Ascensiones a cimas emblemáticas",
+            "desc": "Subidas guiadas a algunas de las cumbres más icónicas de Picos de Europa: la Torre de Cerredo (2.648 m, el techo del macizo), Peña Vieja (2.619 m, accesible desde el teleférico de Fuente Dé) o el Pico Tesorero (2.570 m), con vistas al Naranjo de Bulnes, el Llambrión y Peña Santa.",
+            "duration": "Día completo",
+            "level": "Nivel medio-alto"
           }
         ]
       }
@@ -144,16 +151,16 @@ window.SITE_CONFIG = {
       ],
       "zones": {
         "pirineos": [
-          { "title": "Barranquismo de iniciación", "desc": "Toboganes naturales, saltos opcionales y pozas de agua turquesa en Guara.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Barranco de Barbaruens (iniciación)", "desc": "Toboganes naturales y pequeños saltos opcionales en el sector bajo del barranco de Barbaruens, en el valle de Benasque — ideal para familias y primeras experiencias en el agua.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Barranco de Peonera", "desc": "Uno de los descensos más fotogénicos de Guara: toboganes encadenados y pozas color turquesa en un cañón estrecho y luminoso.", "duration": "Medio día", "level": "Nivel medio" },
           { "title": "Barranquismo deportivo", "desc": "Rápeles de hasta 30 m y recorridos encajados en cañones de caliza.", "duration": "Día completo", "level": "Nivel medio" },
           { "title": "Barranco vertical", "desc": "Cascadas encadenadas y rápeles técnicos para grupos con experiencia.", "duration": "Día completo", "level": "Avanzado" }
         ],
         "picos": [
           { "title": "Barrancos de Liébana", "desc": "Descenso de cañones de aguas cristalinas en el valle de Liébana, a los pies de Picos de Europa.", "duration": "Medio día", "level": "Iniciación" },
-          { "title": "Desfiladero de la Hermida", "desc": "Recorrido acuático por el impresionante desfiladero entre Cantabria y Liébana.", "duration": "Día completo", "level": "Nivel medio" },
-          { "title": "Barranco del Urdón (Tresviso)", "desc": "Descenso técnico junto al antiguo teleférico minero de Tresviso, en uno de los rincones más remotos de Liébana.", "duration": "Día completo", "level": "Avanzado" },
-          { "title": "Barranco técnico de Áliva", "desc": "Rápeles encadenados en un cañón estrecho del macizo central.", "duration": "Día completo", "level": "Avanzado" }
+          { "title": "Barranco de Rubó (La Molina)", "desc": "Barranco asturiano de nivel 1, perfecto para quienes se inician en el barranquismo, con toboganes suaves y pozas tranquilas.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Barranco de Vallegón", "desc": "Barranco asturiano de nivel 2, con rápeles de hasta 22 m, toboganes y saltos opcionales en un recorrido de unas 2 horas.", "duration": "Medio día", "level": "Nivel medio" },
+          { "title": "Barranco de La Farfada (Valdeón, León)", "desc": "Una de las zonas de barranquismo autorizadas dentro del Parque Nacional, en el valle leonés de Valdeón, con un recorrido técnico entre paredes calizas.", "duration": "Medio día", "level": "Nivel medio" }
         ]
       }
     },
@@ -183,8 +190,8 @@ window.SITE_CONFIG = {
         ],
         "picos": [
           { "title": "Escalada en Tornos (Arenas de Cabrales)", "desc": "Vías de iniciación en roca caliza con vistas al valle del Cares.", "duration": "Medio día", "level": "Iniciación" },
-          { "title": "Vías clásicas junto al Cares", "desc": "Escalada de nivel medio junto al mítico sendero del desfiladero.", "duration": "Día completo", "level": "Nivel medio" },
-          { "title": "Escalada en el Macizo de Ándara", "desc": "Crestas y torres calizas del macizo oriental, en un entorno kárstico salvaje y mucho menos frecuentado que el resto de Picos.", "duration": "Día completo", "level": "Avanzado" },
+          { "title": "Escalada deportiva iniciación (Bejes)", "desc": "Vías deportivas bien equipadas en el sector de iniciación de Bejes, en plena Liébana, con recorridos de 15–20 m ideales para empezar en la escalada en roca.", "duration": "Medio día", "level": "Iniciación" },
+          { "title": "Escalada en Fuente Dé (con teleférico)", "desc": "Subimos en el teleférico de Fuente Dé hasta 'El Cable', a 1.823 m, y escalamos vías fáciles junto a Horcados Rojos con el macizo central a la vista.", "duration": "Medio día", "level": "Nivel medio" },
           {
             "title": "Naranjo de Bulnes (Picu Urriellu)",
             "desc": "La cima más icónica de Picos de Europa — una torre caliza vertical que se reconoce desde media España. Subida con noche en refugio a sus pies antes del asalto a una de las paredes con más historia de la escalada española.",
@@ -221,13 +228,22 @@ window.SITE_CONFIG = {
           { "title": "Vía ferrata iniciación", "desc": "Paredes equipadas con cables y peldaños, con vistas abiertas al valle.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Vía ferrata de Lecina", "desc": "Recorrido asequible sobre el río Vero, perfecto para iniciarse con panorámicas abiertas sobre la Sierra de Guara.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Vía ferrata + escalada", "desc": "Combina la vía ferrata con una vía de escalada corta para subir el nivel.", "duration": "Día completo", "level": "Nivel medio" },
-          { "title": "Vía ferrata de Añisclo", "desc": "Recorrido vertiginoso sobre el cañón de Añisclo, con pasarelas colgantes.", "duration": "Día completo", "level": "Nivel medio" }
+          { "title": "Vía ferrata de Iserías", "desc": "En Canfranc-Estación, valle del Aragón, con dificultad K3+ y tramos aéreos sobre el valle.", "duration": "Medio día", "level": "Nivel medio-alto" },
+          { "title": "Vía ferrata El Escuacho", "desc": "En Escarrilla, valle de Tena, con sectores progresivos K1/K2, K3 y K4 — eliges hasta dónde llegar según tu nivel.", "duration": "Medio día", "level": "Nivel medio-alto" },
+          { "title": "Vía ferrata de Escarrilla (K1)", "desc": "Recorrido corto y asegurado de unos 50 m en Escarrilla, ideal para niños y primeras experiencias en vía ferrata.", "duration": "1 hora", "level": "Iniciación" },
+          { "title": "Vía ferrata de Refogons", "desc": "En Campo, valle del Ésera, vía ferrata corta pero vertical con desplomes y un puente tibetano sobre una cueva. Dificultad K4.", "duration": "Medio día", "level": "Avanzado" }
         ],
         "picos": [
           { "title": "Vía ferrata de Caín", "desc": "Ruta equipada junto al desfiladero del Cares, apta para iniciarse.", "duration": "Medio día", "level": "Iniciación" },
           { "title": "Vía ferrata de Poncebos", "desc": "Tramos equipados justo donde arranca la Ruta del Cares, con vistas al desfiladero desde el primer peldaño.", "duration": "Medio día", "level": "Nivel medio" },
           { "title": "Vía ferrata de los Tornos", "desc": "Tramos equipados con cables y puentes colgantes sobre el valle.", "duration": "Medio día", "level": "Nivel medio" },
-          { "title": "Vía ferrata de Camarmeña", "desc": "Recorrido con vistas directas al Naranjo de Bulnes.", "duration": "Día completo", "level": "Nivel medio" }
+          { "title": "Vía ferrata de Camarmeña", "desc": "Recorrido con vistas directas al Naranjo de Bulnes.", "duration": "Día completo", "level": "Nivel medio" },
+          { "title": "Vía ferrata de la Hermida", "desc": "Una de las cuatro vías equipadas en el desfiladero de la Hermida, entre Panes y Potes, con tramos verticales sobre el río Deva.", "duration": "Medio día", "level": "Nivel medio-alto" },
+          { "title": "Combinado: tres ferratas en un día (La Hermida)", "desc": "Encadena las tres vías más asequibles del desfiladero — El Milar, Escalera al Cielo y La Hermida — en una sola jornada sin parar.", "duration": "Día completo", "level": "Nivel medio-alto" },
+          { "title": "Peñarruscos (K6)", "desc": "La vía más dura del desfiladero de la Hermida — solo para quien ya tiene experiencia en vías ferratas exigentes.", "duration": "Medio día", "level": "Avanzado" },
+          { "title": "Vía ferrata de Camaleño (K4)", "desc": "También conocida como 'Los Llanos', con sectores K2, K3 y K4, puente tibetano y un desnivel de unos 70 m.", "duration": "Medio día", "level": "Nivel medio-alto" },
+          { "title": "Vía ferrata de Valdeón", "desc": "Junto al Mirador del Tombo, en Cordiñanes de Valdeón — la primera vía ferrata construida dentro del Parque Nacional de Picos de Europa.", "duration": "Medio día", "level": "Nivel medio" },
+          { "title": "Vía ferrata Vidosa", "desc": "Cerca de Arriondas, en Asturias, una de las vías ferratas más conocidas de la zona, con buenos accesos y vistas al valle.", "duration": "Medio día", "level": "Nivel medio" }
         ]
       }
     },
@@ -259,7 +275,7 @@ window.SITE_CONFIG = {
           { "title": "Raquetas por los Lagos de Covadonga", "desc": "Ruta invernal tranquila hasta los lagos nevados, apta para toda la familia.", "duration": "1 día", "level": "Fácil" },
           { "title": "Raquetas al Mirador de Ordiales", "desc": "Ascenso desde Sotres hasta uno de los balcones nevados más espectaculares de Picos, con el Naranjo de Bulnes al frente.", "duration": "1 día", "level": "Nivel medio" },
           { "title": "Travesía nevada a Fuente Dé", "desc": "Ascenso hasta el mirador del Cable con el macizo central nevado al fondo.", "duration": "1 día", "level": "Nivel medio" },
-          { "title": "Travesía de varios días por los tres macizos", "desc": "Ruta de altura durmiendo en refugio, cruzando los tres macizos de Picos.", "duration": "3–4 días", "level": "Nivel alto" }
+          { "title": "Raquetas por el valle de Valdeón (León)", "desc": "Ruta circular desde Posada de Valdeón por Santa Marina de Valdeón hasta las Fuentes de Torones y Los Cornijales, con vistas al Macizo Occidental y las Torres de Salinas y Friero.", "duration": "1 día", "level": "Nivel medio" }
         ]
       }
     },
@@ -282,9 +298,8 @@ window.SITE_CONFIG = {
         "photos/barranquismo-guara/IMG_6026.WEBP"
       ],
       "options": [
-        { "title": "Barranco del Mascún", "desc": "El barranco más emblemático de Guara: rápeles, pozas y toboganes en un entorno espectacular.", "duration": "1 día (dentro de la semana)", "level": "Nivel medio" },
-        { "title": "Barranco de Añisclo", "desc": "Cañón profundo en el corazón de Ordesa, con pozas de agua cristalina.", "duration": "1 día (dentro de la semana)", "level": "Nivel medio-alto" },
-        { "title": "Barranco del Gorgol", "desc": "Descenso técnico con rápeles encadenados, ideal para grupos con experiencia.", "duration": "1 día (dentro de la semana)", "level": "Avanzado" }
+        { "title": "Semana en Pirineos y Sierra de Guara", "desc": "Una semana completa descendiendo los mejores barrancos del Pirineo aragonés y la Sierra de Guara, con alojamiento, guía y equipo incluidos. Te mandamos la propuesta de barrancos según el nivel del grupo.", "duration": "5–7 días", "level": "Media–Alta" },
+        { "title": "Semana en Picos de Europa", "desc": "Una semana de barranquismo entre Asturias, Cantabria y León, combinando los barrancos más interesantes del entorno de Picos de Europa según la época y el nivel del grupo.", "duration": "5–7 días", "level": "Media–Alta" }
       ]
     },
     {
@@ -307,13 +322,22 @@ window.SITE_CONFIG = {
         "photos/multiaventura/IMG_6023.JPG",
         "photos/multiaventura/IMG_6024.JPG"
       ],
-      "options": [
-        { "title": "Día de barranquismo", "desc": "Rápeles, saltos y pozas en uno de los barrancos de Guara.", "duration": "1 día (de los 5)", "level": "Nivel medio" },
-        { "title": "Día de escalada", "desc": "Iniciación o perfeccionamiento en vías de roca natural.", "duration": "1 día (de los 5)", "level": "Adaptable" },
-        { "title": "Día de trekking", "desc": "Ruta de senderismo por los valles o cumbres del Pirineo.", "duration": "1 día (de los 5)", "level": "Adaptable" },
-        { "title": "Día de rafting", "desc": "Bajada en balsa por los rápidos del río Gállego.", "duration": "1 día (de los 5)", "level": "Iniciación" },
-        { "title": "Día de vía ferrata", "desc": "Ascenso asegurado por una pared equipada con cables y peldaños.", "duration": "1 día (de los 5)", "level": "Adaptable" }
-      ]
+      "zones": {
+        "pirineos": [
+          { "title": "Día de barranquismo", "desc": "Rápeles, saltos y pozas en uno de los barrancos de Guara.", "duration": "1 día (de los 5)", "level": "Nivel medio" },
+          { "title": "Día de escalada", "desc": "Iniciación o perfeccionamiento en vías de roca natural.", "duration": "1 día (de los 5)", "level": "Adaptable" },
+          { "title": "Día de trekking", "desc": "Ruta de senderismo por los valles o cumbres del Pirineo.", "duration": "1 día (de los 5)", "level": "Adaptable" },
+          { "title": "Día de rafting", "desc": "Bajada en balsa por los rápidos del río Gállego.", "duration": "1 día (de los 5)", "level": "Iniciación" },
+          { "title": "Día de vía ferrata", "desc": "Ascenso asegurado por una pared equipada con cables y peldaños.", "duration": "1 día (de los 5)", "level": "Adaptable" }
+        ],
+        "picos": [
+          { "title": "Día de barranquismo", "desc": "Descenso de uno de los barrancos de Liébana, a los pies de Picos de Europa.", "duration": "1 día (de los 5)", "level": "Nivel medio" },
+          { "title": "Día de escalada", "desc": "Escalada en Tornos (Arenas de Cabrales) o en el entorno de Fuente Dé.", "duration": "1 día (de los 5)", "level": "Adaptable" },
+          { "title": "Día de trekking", "desc": "Ruta por uno de los valles o anillos de Picos de Europa.", "duration": "1 día (de los 5)", "level": "Adaptable" },
+          { "title": "Día de descenso en canoa", "desc": "Descenso en canoa por el río Sella, el mismo recorrido del famoso Descenso Internacional del Sella.", "duration": "1 día (de los 5)", "level": "Iniciación" },
+          { "title": "Día de vía ferrata", "desc": "Vía ferrata de Caín o de Poncebos, junto al desfiladero del Cares.", "duration": "1 día (de los 5)", "level": "Adaptable" }
+        ]
+      }
     },
     {
       "id": "grupos",
