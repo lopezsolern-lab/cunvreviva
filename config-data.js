@@ -60,7 +60,7 @@ window.SITE_CONFIG = {
       "duration": "4–8 horas",
       "difficulty": "Adaptable a tu nivel",
       "season": "Todo el año",
-      "price": "75",
+      "price": "50",
       "featured": false,
       "photos": [
         "photos/senderismo/IMG_4098.JPG",
@@ -141,7 +141,7 @@ window.SITE_CONFIG = {
       "duration": "1 día",
       "difficulty": "Media",
       "season": "Junio–Septiembre",
-      "price": "90",
+      "price": "60",
       "featured": true,
       "photos": [
         "photos/barranquismo/IMG_1868.JPG",
@@ -174,7 +174,7 @@ window.SITE_CONFIG = {
       "duration": "Medio día o día completo",
       "difficulty": "Adaptable a tu nivel",
       "season": "Primavera–Otoño",
-      "price": "120",
+      "price": "65",
       "featured": false,
       "photos": [
         "photos/escalada/IMG_4564.JPG",
@@ -257,7 +257,7 @@ window.SITE_CONFIG = {
       "duration": "1–5 días",
       "difficulty": "Baja–Alta",
       "season": "Diciembre–Marzo",
-      "price": "150",
+      "price": "40",
       "featured": false,
       "photos": [
         "photos/raquetas/IMG_1444.JPG",
@@ -289,7 +289,7 @@ window.SITE_CONFIG = {
       "duration": "5–7 días",
       "difficulty": "Media–Alta",
       "season": "Junio–Septiembre",
-      "price": null,
+      "price": "495",
       "featured": false,
       "photos": [
         "photos/barranquismo-guara/IMG_3847.JPG",
@@ -312,7 +312,7 @@ window.SITE_CONFIG = {
       "duration": "5 días",
       "difficulty": "Adaptable",
       "season": "Primavera–Otoño",
-      "price": null,
+      "price": "250",
       "featured": false,
       "photos": [
         "photos/multiaventura/IMG_2587.JPG",
