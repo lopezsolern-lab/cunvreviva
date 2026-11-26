@@ -9,7 +9,7 @@ window.TRANSLATIONS = {
   es: {
     nav: { menu:'Menú', activities:'Actividades', routes:'Actividades', gallery:'Galería', about:'Sobre nosotros', reviews:'Testimonios', faq:'FAQ', book:'Reservar' },
     hero: {
-      eyebrow: 'Guías de Aventura Certificados',
+      eyebrow: 'Tu acceso a la aventura',
       title:   'La aventura\nte está\nesperando.',
       subtitle: 'Barranquismo, escalada y trekking en los Pirineos y Sierra de Guara.\nSeguridad, pasión y naturaleza en estado puro.',
       btnRoutes: 'Ver actividades',
@@ -24,26 +24,26 @@ window.TRANSLATIONS = {
       galleryTitle:    'Galería',
       gallerySub:      'Cada foto es un recuerdo que alguien se llevó a casa.',
       aboutEyebrow:    'Sobre nosotros',
-      aboutTitle:      'Un equipo de guías certificados',
+      aboutTitle:      'La clave de que tu aventura salga perfecta',
       reviewsEyebrow:  'Lo que dicen',
       reviewsTitle:    'Experiencias reales',
       faqEyebrow:      'Preguntas frecuentes',
       faqTitle:        'Todo lo que necesitas saber',
-      contactEyebrow:  'Hablemos',
+      contactEyebrow:  'Reserva',
       contactTitle:    '¿Listo para\ntu próxima\naventura?',
-      contactSub:      'Cuéntanos qué tienes en mente. Te respondemos en menos de 24 horas con disponibilidad y una propuesta personalizada.',
+      contactSub:      'Rellena el formulario y recibe la confirmación de tu aventura al instante — sin llamadas, sin esperas.',
       bannerEyebrow:   'Nuestro compromiso',
       bannerTitle:     'Tu seguridad es lo primero. Tu experiencia, lo que importa.',
-      bannerSubtitle:  'Cada salida está planificada con margen de error, equipamiento de primera clase y protocolos de emergencia. La montaña y el agua se respetan — y se disfrutan.',
-      bannerCta:       'Habla con nosotros'
+      bannerSubtitle:  'Solo trabajamos con equipos que planifican cada salida con margen de seguridad, equipamiento de primera clase y protocolos de emergencia. La montaña y el agua se respetan — y se disfrutan.',
+      bannerCta:       'Reserva tu aventura'
     },
     form: {
       name:'Nombre', email:'Email', service:'Actividad de interés',
       people:'N.º de personas', date:'Fecha aproximada', message:'Mensaje',
       namePh:'Tu nombre', emailPh:'tu@email.com',
       servicePh:'Selecciona una opción…', messagePh:'Cuéntanos tu idea…',
-      send:'Enviar consulta', sending:'Enviando…',
-      success:'¡Mensaje enviado! Te respondemos en menos de 24h.'
+      send:'Reservar ahora', sending:'Reservando…',
+      success:'¡Reserva recibida! Te llega la confirmación automática por email.'
     },
     serviceOptions: ['Senderismo & Trekking','Barranquismo','Escalada en Roca','Vía Ferrata','Raquetas & Esquí de Travesía','Semana de Barranquismo Sierra de Guara','Semana Multiaventura','Grupos & Empresas','Otro / Consulta'],
     serviceBtn: { price:'Reservar', noPrice:'Solicitar info', pick:'Elegir esta opción', info:'Más información' },
@@ -60,9 +60,9 @@ window.TRANSLATIONS = {
       booking:'Formulario de reserva', privacy:'Política de privacidad',
       legal:'Aviso legal', rights:'Todos los derechos reservados.'
     },
-    footerTagline: 'Guías de aventura certificados',
-    certLabel: 'Equipo internacional',
-    certTitle: 'Guías certificados',
+    footerTagline: 'Tu acceso a la aventura real',
+    certLabel: 'valle a valle',
+    certTitle: 'Elegidos a mano',
     services: [
       { id:'senderismo',      title:'Senderismo & Trekking',     badge:'Todos los niveles', description:'Rutas por senderos de montaña con paisajes espectaculares. Desde los Picos de Europa hasta los valles pirenaicos. Adaptado a cada nivel, desde principiante hasta avanzado.', duration:'4–8 horas', difficulty:'Adaptable a tu nivel', season:'Todo el año' },
       { id:'barranquismo',    title:'Barranquismo',              badge:'Más popular',  description:'Descenso de barrancos con rápeles, saltos, toboganes y pozas de agua cristalina. La adrenalina del agua en estado puro en los mejores barrancos del Pirineo.', duration:'1 día', difficulty:'Media', season:'Junio–Septiembre' },
@@ -74,9 +74,9 @@ window.TRANSLATIONS = {
       { id:'grupos',          title:'Grupos & Empresas',         badge:'Grupos',       description:'Team building, despedidas o escapadas con amigos. Experiencias multiaventura personalizadas para grupos de hasta 12 personas en entornos naturales únicos.', duration:'A medida', difficulty:'Adaptable', season:'Todo el año' }
     ],
     testimonials: [
-      { text:'El descenso del Mascún fue absolutamente brutal. Rápeles, pozas y toboganes naturales alucinantes. El equipo de ASTRAVIA conoce cada rincón del barranco y hace que todo sea seguro y divertido a la vez.', author:'Carlos M.', context:'Barranco del Mascún, Sierra de Guara' },
-      { text:'Primera vez escalando en roca y el equipo lo hizo fácil y emocionante. En pocas horas ya estaba en la pared sin miedo. El entorno del Pirineo es espectacular. Repito seguro.', author:'Marta L.', context:'Escalada en el Pirineo aragonés' },
-      { text:'Hicimos la ruta circular de los Picos de Europa con ASTRAVIA. Tres días inolvidables, buena compañía y vistas que quitan el aliento. Un equipo que sabe lo que hace y transmite pasión por la montaña.', author:'Javier S.', context:'Trekking Picos de Europa' },
+      { text:'El descenso del Mascún fue absolutamente brutal. Rápeles, pozas y toboganes naturales alucinantes. ASTRAVIA nos puso en contacto con un equipo que conoce cada rincón del barranco y lo hace seguro y divertido a la vez.', author:'Carlos M.', context:'Barranco del Mascún, Sierra de Guara' },
+      { text:'Primera vez escalando en roca y el equipo que nos asignó ASTRAVIA lo hizo fácil y emocionante. En pocas horas ya estaba en la pared sin miedo. El entorno del Pirineo es espectacular. Repito seguro.', author:'Marta L.', context:'Escalada en el Pirineo aragonés' },
+      { text:'Reservamos la ruta circular de los Picos de Europa a través de ASTRAVIA. Tres días inolvidables, buena compañía y vistas que quitan el aliento. Dieron con el equipo perfecto para nosotros.', author:'Javier S.', context:'Trekking Picos de Europa' },
       { text:'La semana multiaventura superó todas mis expectativas. Barranquismo, escalada y trekking en cinco días increíbles. El catálogo de actividades que nos mandaron antes era perfecto para elegir.', author:'Lucía P.', context:'Semana Multiaventura, Pirineos' }
     ],
     faq: [
@@ -88,8 +88,8 @@ window.TRANSLATIONS = {
       { question:'¿Hacéis actividades con niños?', answer:'Sí, tenemos barrancos y rutas especialmente adaptadas para familias con niños a partir de 6 años. El barranquismo familiar es una de las experiencias más especiales que guío.' },
       { question:'¿En qué idiomas se realizan las actividades?', answer:'Las actividades se realizan en español e inglés. Si tu grupo es internacional, no hay problema — guío con fluidez en ambos idiomas para que todo el mundo disfrute al máximo de la experiencia.' }
     ],
-    bio1: 'Somos un equipo de guías certificados con más de 10 años de experiencia explorando barrancos, paredes de roca y senderos de montaña en los Pirineos, la Sierra de Guara y los Picos de Europa. El barranquismo, la escalada y el trekking no son solo nuestro trabajo — son nuestra forma de entender la naturaleza y de compartirla con quien se acerca a ella por primera vez.',
-    bio2: 'Guías certificados especializados en barranquismo técnico y deportivo, escalada en roca y senderismo de montaña. Hemos guiado cientos de descensos en los barrancos más espectaculares de la Sierra de Guara — incluyendo el Mascún, Añisclo y Gorgol — y hemos recorrido los grandes senderos del Pirineo y los Picos de Europa con grupos de todos los niveles.',
+    bio1: 'Llevamos más de 10 años recorriendo barrancos, paredes de roca y senderos de montaña en los Pirineos, la Sierra de Guara y los Picos de Europa. Ese conocimiento es lo que ponemos a tu servicio: encontramos, seleccionamos y coordinamos cada detalle para que tu aventura salga perfecta, de principio a fin.',
+    bio2: 'Trabajamos solo con los mejores especialistas de cada valle — técnicos en barranquismo, guías de escalada, montañeros — y coordinamos tu reserva directamente con ellos. Nosotros cuidamos cada detalle; tú solo te preocupas de disfrutar. Esto es lo que exigimos a cada colaborador:',
     certifications: ['Técnico Deportivo Barranquismo','Escalada RFEM','Guía de Montaña','Primeros Auxilios','Rescate en Montaña','Meteorología'],
     videoTitle: 'Barranquismo en Sierra de Guara'
   },
@@ -98,7 +98,7 @@ window.TRANSLATIONS = {
   en: {
     nav: { menu:'Menu', activities:'Activities', routes:'Activities', gallery:'Gallery', about:'About us', reviews:'Reviews', faq:'FAQ', book:'Book Now' },
     hero: {
-      eyebrow: 'Certified Adventure Guides',
+      eyebrow: 'Your Access to Adventure',
       title:   'Adventure\nis waiting\nfor you.',
       subtitle: 'Canyoning, rock climbing and trekking in the Pyrenees and Sierra de Guara.\nSafety, passion and nature at its finest.',
       btnRoutes: 'View activities',
@@ -113,26 +113,26 @@ window.TRANSLATIONS = {
       galleryTitle:    'Gallery',
       gallerySub:      'Every photo is a memory someone took home.',
       aboutEyebrow:    'About us',
-      aboutTitle:      'A team of certified guides',
+      aboutTitle:      'The key to a perfect adventure',
       reviewsEyebrow:  'What they say',
       reviewsTitle:    'Real experiences',
       faqEyebrow:      'Frequently asked questions',
       faqTitle:        'Everything you need to know',
-      contactEyebrow:  'Let\'s talk',
+      contactEyebrow:  'Book now',
       contactTitle:    'Ready for\nyour next\nadventure?',
-      contactSub:      'Tell us what you have in mind. We\'ll reply within 24 hours with availability and a personalised proposal.',
+      contactSub:      'Fill in the form and get your adventure confirmed instantly — no calls, no waiting.',
       bannerEyebrow:   'Our commitment',
       bannerTitle:     'Your safety comes first. Your experience, what matters.',
-      bannerSubtitle:  'Every outing is planned with safety margins, top-class equipment and emergency protocols. The mountain and the water deserve respect — and enjoyment.',
-      bannerCta:       'Talk to us'
+      bannerSubtitle:  'We only work with teams who plan every outing with safety margins, top-class equipment and emergency protocols. The mountain and the water deserve respect — and enjoyment.',
+      bannerCta:       'Book your adventure'
     },
     form: {
       name:'Name', email:'Email', service:'Activity of interest',
       people:'Number of people', date:'Approximate date', message:'Message',
       namePh:'Your name', emailPh:'you@email.com',
       servicePh:'Select an option…', messagePh:'Tell us your idea…',
-      send:'Send enquiry', sending:'Sending…',
-      success:'Message sent! We\'ll reply within 24h.'
+      send:'Book now', sending:'Booking…',
+      success:'Booking received! Your confirmation arrives automatically by email.'
     },
     serviceOptions: ['Hiking & Trekking','Canyoning','Rock Climbing','Via Ferrata','Snowshoeing & Ski Touring','Canyoning Week Sierra de Guara','Multi-Adventure Week','Groups & Corporate','Other / Enquiry'],
     serviceBtn: { price:'Book', noPrice:'Request info', pick:'Choose this option', info:'More information' },
@@ -149,9 +149,9 @@ window.TRANSLATIONS = {
       booking:'Booking form', privacy:'Privacy policy',
       legal:'Legal notice', rights:'All rights reserved.'
     },
-    footerTagline: 'Certified adventure guides',
-    certLabel: 'International team',
-    certTitle: 'Certified guides',
+    footerTagline: 'Your access to real adventure',
+    certLabel: 'valley by valley',
+    certTitle: 'Hand-picked',
     services: [
       { id:'senderismo',      title:'Hiking & Trekking',          badge:'All levels',    description:'Mountain trails with spectacular scenery. From the Picos de Europa to the Pyrenean valleys. Adapted to every level, from beginner to advanced.', duration:'4–8 hours', difficulty:'Adapted to your level', season:'Year-round',
         zones: { pirineos: [
@@ -225,9 +225,9 @@ window.TRANSLATIONS = {
         ] }
     ],
     testimonials: [
-      { text:'The Mascún descent was absolutely incredible. Abseils, pools and natural slides — mind-blowing. The ASTRAVIA team knows every corner of the canyon and makes everything safe and fun at the same time.', author:'Carlos M.', context:'Mascún Canyon, Sierra de Guara' },
-      { text:'First time rock climbing and the team made it easy and exciting. Within hours I was on the wall without fear. The Pyrenees setting is spectacular. Definitely coming back.', author:'Marta L.', context:'Rock climbing, Aragonese Pyrenees' },
-      { text:'We did the circular route through the Picos de Europa with ASTRAVIA. Three unforgettable days, great company and breathtaking views. A team that knows its craft and truly loves the mountains.', author:'Javier S.', context:'Trekking Picos de Europa' },
+      { text:'The Mascún descent was absolutely incredible. Abseils, pools and natural slides — mind-blowing. ASTRAVIA connected us with a team that knows every corner of the canyon and makes everything safe and fun at the same time.', author:'Carlos M.', context:'Mascún Canyon, Sierra de Guara' },
+      { text:'First time rock climbing, and the team ASTRAVIA matched us with made it easy and exciting. Within hours I was on the wall without fear. The Pyrenees setting is spectacular. Definitely coming back.', author:'Marta L.', context:'Rock climbing, Aragonese Pyrenees' },
+      { text:'We booked the circular route through the Picos de Europa through ASTRAVIA. Three unforgettable days, great company and breathtaking views. They found us the perfect team.', author:'Javier S.', context:'Trekking Picos de Europa' },
       { text:'The multi-adventure week exceeded all expectations. Canyoning, climbing and trekking over five incredible days. The activity catalogue they sent us beforehand was perfect for choosing our combination.', author:'Lucía P.', context:'Multi-Adventure Week, Pyrenees' }
     ],
     faq: [
@@ -239,8 +239,8 @@ window.TRANSLATIONS = {
       { question:'Do you do activities with children?', answer:'Yes, we have canyons and routes specially adapted for families with children from age 6. Family canyoning is one of the most special experiences I guide.' },
       { question:'What languages are activities conducted in?', answer:'Activities are conducted in Spanish and English. If your group is international, no problem — I guide fluently in both languages so everyone gets the most out of the experience.' }
     ],
-    bio1: 'We\'re a team of certified guides with over 10 years of experience exploring canyons, rock faces and mountain trails in the Pyrenees, Sierra de Guara and the Picos de Europa. Canyoning, rock climbing and trekking aren\'t just our job — they\'re our way of understanding nature and sharing it with those who experience it for the first time.',
-    bio2: 'Certified guides specialising in technical and sport canyoning, rock climbing and mountain trekking. We\'ve led hundreds of descents through the most spectacular canyons of Sierra de Guara — including Mascún, Añisclo and Gorgol — and have crossed the great trails of the Pyrenees and Picos de Europa with groups of all levels.',
+    bio1: 'We\'ve spent more than 10 years exploring canyons, rock faces and mountain trails in the Pyrenees, Sierra de Guara and the Picos de Europa. That knowledge is what we put to work for you: we find, select and coordinate every detail so your adventure comes out perfect, start to finish.',
+    bio2: 'We only work with the best specialists in each valley — canyoning technicians, climbing guides, mountain trekkers — and coordinate your booking directly with them. We handle every detail; you just focus on enjoying it. Here\'s what we demand from every partner:',
     certifications: ['Sport Canyoning Technician','Rock Climbing RFEM','Mountain Guide','First Aid','Mountain Rescue','Meteorology'],
     videoTitle: 'Canyoning in Sierra de Guara'
   },
@@ -249,7 +249,7 @@ window.TRANSLATIONS = {
   nl: {
     nav: { menu:'Menu', activities:'Activiteiten', routes:'Activiteiten', gallery:'Galerij', about:'Over ons', reviews:'Ervaringen', faq:'FAQ', book:'Boeken' },
     hero: {
-      eyebrow: 'Gecertificeerde Avonturengidsen',
+      eyebrow: 'Jouw Toegang tot Avontuur',
       title:   'Het avontuur\nwacht\nop jou.',
       subtitle: 'Canyoning, klimmen en trekking in de Pyreneeën en Sierra de Guara.\nVeiligheid, passie en natuur op zijn mooist.',
       btnRoutes: 'Bekijk activiteiten',
@@ -264,26 +264,26 @@ window.TRANSLATIONS = {
       galleryTitle:    'Galerij',
       gallerySub:      'Elke foto is een herinnering die iemand mee naar huis nam.',
       aboutEyebrow:    'Over ons',
-      aboutTitle:      'Een team van gecertificeerde gidsen',
+      aboutTitle:      'De sleutel tot een perfect avontuur',
       reviewsEyebrow:  'Wat ze zeggen',
       reviewsTitle:    'Echte ervaringen',
       faqEyebrow:      'Veelgestelde vragen',
       faqTitle:        'Alles wat je moet weten',
-      contactEyebrow:  'Laten we praten',
+      contactEyebrow:  'Boek nu',
       contactTitle:    'Klaar voor\njouw volgende\navontuur?',
-      contactSub:      'Vertel ons wat je in gedachten hebt. We reageren binnen 24 uur met beschikbaarheid en een persoonlijk voorstel.',
+      contactSub:      'Vul het formulier in en ontvang direct de bevestiging van je avontuur — geen gebel, geen wachten.',
       bannerEyebrow:   'Onze belofte',
       bannerTitle:     'Jouw veiligheid staat voorop. Jouw ervaring, wat telt.',
-      bannerSubtitle:  'Elke tocht wordt gepland met veiligheidsmarge, topuitrusting en noodprotocollen. De berg en het water verdienen respect — en plezier.',
-      bannerCta:       'Praat met ons'
+      bannerSubtitle:  'We werken alleen samen met teams die elke tocht plannen met veiligheidsmarges, topuitrusting en noodprotocollen. De berg en het water verdienen respect — en plezier.',
+      bannerCta:       'Boek je avontuur'
     },
     form: {
       name:'Naam', email:'E-mail', service:'Activiteit van interesse',
       people:'Aantal personen', date:'Gewenste datum', message:'Bericht',
       namePh:'Jouw naam', emailPh:'jij@email.nl',
       servicePh:'Selecteer een optie…', messagePh:'Vertel ons jouw idee…',
-      send:'Verstuur aanvraag', sending:'Versturen…',
-      success:'Bericht verstuurd! We reageren binnen 24u.'
+      send:'Nu boeken', sending:'Boeken…',
+      success:'Boeking ontvangen! Je bevestiging komt automatisch per e-mail.'
     },
     serviceOptions: ['Wandelen & Trekking','Canyoning','Klimmen','Via Ferrata','Sneeuwschoenen & Skitochten','Canyoningweek Sierra de Guara','Multiaventura Week','Groepen & Bedrijven','Overig / Aanvraag'],
     serviceBtn: { price:'Boeken', noPrice:'Info aanvragen', pick:'Deze optie kiezen', info:'Meer informatie' },
@@ -300,9 +300,9 @@ window.TRANSLATIONS = {
       booking:'Boekingsformulier', privacy:'Privacybeleid',
       legal:'Juridische mededeling', rights:'Alle rechten voorbehouden.'
     },
-    footerTagline: 'Gecertificeerde avontuurgidsen',
-    certLabel: 'Internationaal team',
-    certTitle: 'Gecertificeerde gidsen',
+    footerTagline: 'Jouw toegang tot echt avontuur',
+    certLabel: 'vallei voor vallei',
+    certTitle: 'Met de hand gekozen',
     services: [
       { id:'senderismo',      title:'Wandelen & Trekking',          badge:'Alle niveaus',  description:'Bergpaden met spectaculaire landschappen. Van de Picos de Europa tot de Pyrenese valleien. Aangepast aan elk niveau, van beginner tot gevorderd.', duration:'4–8 uur', difficulty:'Aangepast aan jouw niveau', season:'Het hele jaar',
         zones: { pirineos: [
@@ -376,9 +376,9 @@ window.TRANSLATIONS = {
         ] }
     ],
     testimonials: [
-      { text:'De afdaling van de Mascún was absoluut ongelooflijk. Abseilen, poelen en natuurlijke glijbanen — geweldig! Het team van ASTRAVIA kent elke hoek van de canyon en maakt alles veilig én leuk.', author:'Carlos M.', context:'Mascún Canyon, Sierra de Guara' },
-      { text:'Eerste keer klimmen en het team maakte het makkelijk en opwindend. Binnen een paar uur hing ik zonder angst aan de rotswand. De Pyreneeën zijn schitterend. Ik kom zeker terug!', author:'Marta L.', context:'Klimmen, Aragonese Pyreneeën' },
-      { text:'We deden de rondwandeling door de Picos de Europa met ASTRAVIA. Drie onvergetelijke dagen, goed gezelschap en adembenemende uitzichten. Een team met echte passie voor de bergen.', author:'Javier S.', context:'Trekking Picos de Europa' },
+      { text:'De afdaling van de Mascún was absoluut ongelooflijk. Abseilen, poelen en natuurlijke glijbanen — geweldig! ASTRAVIA bracht ons in contact met een team dat elke hoek van de canyon kent en alles veilig én leuk maakt.', author:'Carlos M.', context:'Mascún Canyon, Sierra de Guara' },
+      { text:'Eerste keer klimmen, en het team dat ASTRAVIA voor ons vond maakte het makkelijk en opwindend. Binnen een paar uur hing ik zonder angst aan de rotswand. De Pyreneeën zijn schitterend. Ik kom zeker terug!', author:'Marta L.', context:'Klimmen, Aragonese Pyreneeën' },
+      { text:'We boekten de rondwandeling door de Picos de Europa via ASTRAVIA. Drie onvergetelijke dagen, goed gezelschap en adembenemende uitzichten. Ze vonden het perfecte team voor ons.', author:'Javier S.', context:'Trekking Picos de Europa' },
       { text:'De multiaventura week overtrof alle verwachtingen. Canyoning, klimmen en trekking in vijf ongelooflijke dagen. De catalogus die ze vooraf stuurden was perfect om onze combinatie te kiezen.', author:'Lucía P.', context:'Multiaventura Week, Pyreneeën' }
     ],
     faq: [
@@ -390,8 +390,8 @@ window.TRANSLATIONS = {
       { question:'Doen jullie activiteiten met kinderen?', answer:'Ja, we hebben canyons en routes speciaal aangepast voor gezinnen met kinderen vanaf 6 jaar. Familie-canyoning is een van de bijzonderste ervaringen die ik begeleid.' },
       { question:'In welke talen worden de activiteiten begeleid?', answer:'Activiteiten worden begeleid in het Spaans en Engels. Als jouw groep internationaal is, geen probleem — ik gids vloeiend in beide talen zodat iedereen optimaal geniet van de ervaring.' }
     ],
-    bio1: 'Wij zijn een team van gecertificeerde gidsen met meer dan 10 jaar ervaring in het verkennen van canyons, rotswanden en bergpaden in de Pyreneeën, Sierra de Guara en de Picos de Europa. Canyoning, klimmen en trekking zijn niet alleen ons werk — het is onze manier om de natuur te begrijpen en te delen met mensen die er voor het eerst kennis mee maken.',
-    bio2: 'Gecertificeerde gidsen gespecialiseerd in technisch en sportief canyoning, rotsklimmen en bergwandelen. We hebben honderden afdalingen geleid door de mooiste canyons van Sierra de Guara — waaronder Mascún, Añisclo en Gorgol — en hebben de grote paden van de Pyreneeën en Picos de Europa verkend met groepen van alle niveaus.',
+    bio1: 'We verkennen al meer dan 10 jaar canyons, rotswanden en bergpaden in de Pyreneeën, Sierra de Guara en de Picos de Europa. Die kennis zetten we voor jou in: we vinden, selecteren en coördineren elk detail zodat jouw avontuur perfect verloopt, van begin tot eind.',
+    bio2: 'We werken alleen met de beste specialisten van elke vallei — canyoning-technici, klimgidsen, berggidsen — en regelen jouw boeking rechtstreeks met hen. Wij regelen elk detail; jij hoeft alleen maar te genieten. Dit eisen we van elke partner:',
     certifications: ['Sport Canyoning Technicus','Klimmen RFEM','Berggids','EHBO','Bergredding','Meteorologie'],
     videoTitle: 'Canyoning in Sierra de Guara'
   },
@@ -400,7 +400,7 @@ window.TRANSLATIONS = {
   fr: {
     nav: { menu:'Menu', activities:'Activités', routes:'Activités', gallery:'Galerie', about:'À propos de nous', reviews:'Avis', faq:'FAQ', book:'Réserver' },
     hero: {
-      eyebrow: 'Guides d\'Aventure Certifiés',
+      eyebrow: 'Votre Accès à l\'Aventure',
       title:   'L\'aventure\nvous\nattend.',
       subtitle: 'Canyoning, escalade et trekking dans les Pyrénées et la Sierra de Guara.\nSécurité, passion et nature à l\'état pur.',
       btnRoutes: 'Voir les activités',
@@ -415,26 +415,26 @@ window.TRANSLATIONS = {
       galleryTitle:    'Galerie',
       gallerySub:      'Chaque photo est un souvenir que quelqu\'un a emporté avec soi.',
       aboutEyebrow:    'À propos de nous',
-      aboutTitle:      'Une équipe de guides certifiés',
+      aboutTitle:      'La clé d\'une aventure parfaite',
       reviewsEyebrow:  'Ce qu\'ils disent',
       reviewsTitle:    'Expériences réelles',
       faqEyebrow:      'Questions fréquentes',
       faqTitle:        'Tout ce que vous devez savoir',
-      contactEyebrow:  'Parlons-en',
+      contactEyebrow:  'Réservez',
       contactTitle:    'Prêt pour\nvotre prochaine\naventure ?',
-      contactSub:      'Dites-nous ce que vous avez en tête. Nous vous répondons en moins de 24 heures avec les disponibilités et une proposition personnalisée.',
+      contactSub:      'Remplissez le formulaire et recevez la confirmation de votre aventure instantanément — sans appel, sans attente.',
       bannerEyebrow:   'Notre engagement',
       bannerTitle:     'Votre sécurité avant tout. Votre expérience, ce qui compte.',
-      bannerSubtitle:  'Chaque sortie est planifiée avec des marges de sécurité, un équipement de première classe et des protocoles d\'urgence. La montagne et l\'eau méritent le respect — et le plaisir.',
-      bannerCta:       'Parlez-nous'
+      bannerSubtitle:  'Nous ne travaillons qu\'avec des équipes qui planifient chaque sortie avec des marges de sécurité, un équipement de première classe et des protocoles d\'urgence. La montagne et l\'eau méritent le respect — et le plaisir.',
+      bannerCta:       'Réservez votre aventure'
     },
     form: {
       name:'Nom', email:'E-mail', service:'Activité souhaitée',
       people:'Nombre de personnes', date:'Date approximative', message:'Message',
       namePh:'Votre nom', emailPh:'vous@email.com',
       servicePh:'Sélectionnez une option…', messagePh:'Dites-nous votre idée…',
-      send:'Envoyer la demande', sending:'Envoi en cours…',
-      success:'Message envoyé ! Nous vous répondons dans les 24h.'
+      send:'Réserver maintenant', sending:'Réservation…',
+      success:'Réservation reçue ! Votre confirmation arrive automatiquement par e-mail.'
     },
     serviceOptions: ['Randonnée & Trekking','Canyoning','Escalade','Via Ferrata','Raquettes & Ski de randonnée','Semaine Canyoning Sierra de Guara','Semaine Multi-Aventure','Groupes & Entreprises','Autre / Renseignement'],
     serviceBtn: { price:'Réserver', noPrice:'Demander des infos', pick:'Choisir cette option', info:'Plus d\'informations' },
@@ -451,9 +451,9 @@ window.TRANSLATIONS = {
       booking:'Formulaire de réservation', privacy:'Politique de confidentialité',
       legal:'Mentions légales', rights:'Tous droits réservés.'
     },
-    footerTagline: 'Guides d\'aventure certifiés',
-    certLabel: 'Équipe internationale',
-    certTitle: 'Guides certifiés',
+    footerTagline: 'Votre accès à l\'aventure authentique',
+    certLabel: 'vallée par vallée',
+    certTitle: 'Triés sur le volet',
     services: [
       { id:'senderismo',      title:'Randonnée & Trekking',         badge:'Tous niveaux',  description:'Sentiers de montagne avec des paysages spectaculaires. Des Picos de Europa aux vallées pyrénéennes. Adapté à chaque niveau, du débutant à l\'avancé.', duration:'4–8 heures', difficulty:'Adapté à votre niveau', season:'Toute l\'année',
         zones: { pirineos: [
@@ -527,9 +527,9 @@ window.TRANSLATIONS = {
         ] }
     ],
     testimonials: [
-      { text:'La descente du Mascún était absolument incroyable. Rappels, bassins et toboggans naturels époustouflants. L\'équipe d\'ASTRAVIA connaît chaque recoin du canyon et rend tout sûr et amusant à la fois.', author:'Carlos M.', context:'Canyon du Mascún, Sierra de Guara' },
-      { text:'Première fois en escalade et l\'équipe a rendu ça facile et excitant. En quelques heures j\'étais sur la paroi sans peur. Le cadre des Pyrénées est spectaculaire. Je reviendrai c\'est certain.', author:'Marta L.', context:'Escalade dans les Pyrénées aragonaises' },
-      { text:'Nous avons fait le circuit des Picos de Europa avec ASTRAVIA. Trois jours inoubliables, bonne compagnie et vues à couper le souffle. Une équipe passionnée qui sait parfaitement ce qu\'elle fait.', author:'Javier S.', context:'Trekking Picos de Europa' },
+      { text:'La descente du Mascún était absolument incroyable. Rappels, bassins et toboggans naturels époustouflants. ASTRAVIA nous a mis en contact avec une équipe qui connaît chaque recoin du canyon et rend tout sûr et amusant à la fois.', author:'Carlos M.', context:'Canyon du Mascún, Sierra de Guara' },
+      { text:'Première fois en escalade, et l\'équipe qu\'ASTRAVIA nous a trouvée a rendu ça facile et excitant. En quelques heures j\'étais sur la paroi sans peur. Le cadre des Pyrénées est spectaculaire. Je reviendrai c\'est certain.', author:'Marta L.', context:'Escalade dans les Pyrénées aragonaises' },
+      { text:'Nous avons réservé le circuit des Picos de Europa via ASTRAVIA. Trois jours inoubliables, bonne compagnie et vues à couper le souffle. Ils nous ont trouvé l\'équipe parfaite.', author:'Javier S.', context:'Trekking Picos de Europa' },
       { text:'La semaine multi-aventure a dépassé toutes mes attentes. Canyoning, escalade et trekking en cinq jours incroyables. Le catalogue d\'activités envoyé à l\'avance était parfait pour choisir notre combinaison.', author:'Lucía P.', context:'Semaine Multi-Aventure, Pyrénées' }
     ],
     faq: [
@@ -541,8 +541,8 @@ window.TRANSLATIONS = {
       { question:'Faites-vous des activités avec des enfants ?', answer:'Oui, nous avons des canyons et des itinéraires spécialement adaptés aux familles avec des enfants à partir de 6 ans. Le canyoning en famille est l\'une des expériences les plus spéciales que je guide.' },
       { question:'Dans quelles langues sont conduites les activités ?', answer:'Les activités se déroulent en espagnol et en anglais. Si votre groupe est international, aucun problème — je guide couramment dans les deux langues pour que tout le monde profite pleinement de l\'expérience.' }
     ],
-    bio1: 'Nous sommes une équipe de guides certifiés avec plus de 10 ans d\'expérience dans l\'exploration de canyons, parois rocheuses et sentiers de montagne dans les Pyrénées, la Sierra de Guara et les Picos de Europa. Le canyoning, l\'escalade et la randonnée ne sont pas seulement notre travail — c\'est notre façon de comprendre la nature et de la partager avec ceux qui la découvrent pour la première fois.',
-    bio2: 'Guides certifiés spécialisés en canyoning technique et sportif, escalade en rocher et randonnée en montagne. Nous avons guidé des centaines de descentes dans les canyons les plus spectaculaires de la Sierra de Guara — dont le Mascún, Añisclo et Gorgol — et avons parcouru les grands sentiers des Pyrénées et des Picos de Europa avec des groupes de tous niveaux.',
+    bio1: 'Cela fait plus de 10 ans que nous explorons des canyons, des parois rocheuses et des sentiers de montagne dans les Pyrénées, la Sierra de Guara et les Picos de Europa. Nous mettons cette connaissance à votre service : nous trouvons, sélectionnons et coordonnons chaque détail pour que votre aventure soit parfaite, du début à la fin.',
+    bio2: 'Nous travaillons uniquement avec les meilleurs spécialistes de chaque vallée — techniciens en canyoning, guides d\'escalade, montagnards — et coordonnons votre réservation directement avec eux. Nous nous occupons de chaque détail ; vous n\'avez qu\'à profiter. Voici ce que nous exigeons de chaque partenaire :',
     certifications: ['Technicien Canyoning Sportif','Escalade RFEM','Guide de Montagne','Premiers Secours','Secours en Montagne','Météorologie'],
     videoTitle: 'Canyoning dans la Sierra de Guara'
   }

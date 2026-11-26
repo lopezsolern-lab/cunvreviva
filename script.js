@@ -125,15 +125,17 @@ document.getElementById('contactForm').addEventListener('submit', (e) => {
   const form = e.target;
   const btn = form.querySelector('.btn');
   const success = document.getElementById('formSuccess');
+  const t = (window.TRANSLATIONS && window.TRANSLATIONS[window.currentLang]) || (window.TRANSLATIONS && window.TRANSLATIONS.es) || {};
+  const formText = t.form || {};
 
   btn.disabled = true;
-  btn.querySelector('.btn__text').textContent = 'Enviando…';
+  btn.querySelector('.btn__text').textContent = formText.sending || 'Reservando…';
 
-  // Simulate async send (replace with real fetch to your backend/formspree)
+  // Simulate async send (replace with real fetch to your backend/automation)
   setTimeout(() => {
     form.reset();
     btn.disabled = false;
-    btn.querySelector('.btn__text').textContent = 'Enviar consulta';
+    btn.querySelector('.btn__text').textContent = formText.send || 'Reservar ahora';
     success.classList.add('visible');
     setTimeout(() => success.classList.remove('visible'), 5000);
   }, 1200);
@@ -404,6 +406,9 @@ window.__openActivityModal = openActivityModal;
     item.className = 'gallery-carousel__item';
     const img = document.createElement('img');
     img.src = src; img.alt = alts[i]; img.loading = 'lazy';
+    // Portrait photos get letterboxed instead of cropped, so nothing important is cut off
+    const markIfPortrait = () => { if (img.naturalHeight > img.naturalWidth) img.classList.add('is-portrait'); };
+    if (img.complete) markIfPortrait(); else img.addEventListener('load', markIfPortrait);
     item.appendChild(img);
     track.appendChild(item);
   });

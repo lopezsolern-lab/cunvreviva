@@ -1491,6 +1491,10 @@ input, textarea, select { font-family: var(--font); }
   display: block;
   transition: transform .4s ease;
 }
+.gallery-carousel__item img.is-portrait {
+  object-fit: contain;
+  background: #000;
+}
 /* States */
 .gallery-carousel__item.is-active {
   z-index: 5;

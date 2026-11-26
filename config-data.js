@@ -280,19 +280,19 @@ window.SITE_CONFIG = {
   ],
   "testimonials": [
     {
-      "text": "El descenso del Mascún fue absolutamente brutal. Rápeles, pozas y toboganes naturales alucinantes. El equipo de ASTRAVIA conoce cada rincón del barranco y hace que todo sea seguro y divertido a la vez.",
+      "text": "El descenso del Mascún fue absolutamente brutal. Rápeles, pozas y toboganes naturales alucinantes. ASTRAVIA nos puso en contacto con un equipo que conoce cada rincón del barranco y lo hace seguro y divertido a la vez.",
       "author": "Carlos M.",
       "context": "Barranco del Mascún, Sierra de Guara",
       "avatar": "https://i.pravatar.cc/60?img=11"
     },
     {
-      "text": "Primera vez escalando en roca y el equipo lo hizo fácil y emocionante. En pocas horas ya estaba en la pared sin miedo. El entorno del Pirineo es espectacular. Repito seguro.",
+      "text": "Primera vez escalando en roca y el equipo que nos asignó ASTRAVIA lo hizo fácil y emocionante. En pocas horas ya estaba en la pared sin miedo. El entorno del Pirineo es espectacular. Repito seguro.",
       "author": "Marta L.",
       "context": "Escalada en el Pirineo aragonés",
       "avatar": "https://i.pravatar.cc/60?img=5"
     },
     {
-      "text": "Hicimos la ruta circular de los Picos de Europa con ASTRAVIA. Tres días inolvidables, buena compañía y vistas que quitan el aliento. Un equipo que sabe lo que hace y transmite pasión por la montaña.",
+      "text": "Reservamos la ruta circular de los Picos de Europa a través de ASTRAVIA. Tres días inolvidables, buena compañía y vistas que quitan el aliento. Dieron con el equipo perfecto para nosotros.",
       "author": "Javier S.",
       "context": "Trekking Picos de Europa",
       "avatar": "https://i.pravatar.cc/60?img=33"
