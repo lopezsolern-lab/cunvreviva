@@ -502,39 +502,3 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
   });
 });
-
-// ============================
-// INTRO / BIENVENIDA
-// ============================
-(function () {
-  const introOverlay = document.getElementById('introOverlay');
-  const introWelcome = document.getElementById('introWelcome');
-  if (!introOverlay || introOverlay.style.display === 'none') return;
-
-  const introLangs = ['es', 'en', 'nl', 'fr'];
-  const introWords = introLangs
-    .map((lang) => window.TRANSLATIONS && window.TRANSLATIONS[lang] && window.TRANSLATIONS[lang].intro && window.TRANSLATIONS[lang].intro.welcome)
-    .filter(Boolean);
-  if (!introWords.length) introWords.push(introWelcome.textContent);
-
-  const WORD_MS = 550;
-  let i = 0;
-  const cycle = setInterval(() => {
-    i++;
-    if (i >= introWords.length) { clearInterval(cycle); return; }
-    introWelcome.classList.add('intro-overlay__welcome--swap');
-    setTimeout(() => {
-      introWelcome.textContent = introWords[i];
-      introWelcome.classList.remove('intro-overlay__welcome--swap');
-    }, 150);
-  }, WORD_MS);
-
-  const dismissIntro = () => {
-    clearInterval(cycle);
-    introOverlay.classList.add('intro-overlay--hidden');
-    document.body.classList.remove('intro-active');
-    setTimeout(() => introOverlay.remove(), 700);
-  };
-  introOverlay.addEventListener('click', dismissIntro);
-  setTimeout(dismissIntro, 800 + WORD_MS * introWords.length + 200);
-})();

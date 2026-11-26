@@ -8,7 +8,6 @@ window.TRANSLATIONS = {
   // ── ESPAÑOL ────────────────────────────────────────────────
   es: {
     nav: { menu:'Menú', activities:'Actividades', routes:'Actividades', gallery:'Galería', about:'Sobre nosotros', reviews:'Testimonios', faq:'FAQ', book:'Reservar' },
-    intro: { welcome: 'Bienvenido a ASTRAVIA' },
     hero: {
       eyebrow: 'Tu acceso a la aventura',
       title:   'La aventura\nte está\nesperando.',
@@ -98,7 +97,6 @@ window.TRANSLATIONS = {
   // ── ENGLISH ────────────────────────────────────────────────
   en: {
     nav: { menu:'Menu', activities:'Activities', routes:'Activities', gallery:'Gallery', about:'About us', reviews:'Reviews', faq:'FAQ', book:'Book Now' },
-    intro: { welcome: 'Welcome to ASTRAVIA' },
     hero: {
       eyebrow: 'Your Access to Adventure',
       title:   'Adventure\nis waiting\nfor you.',
@@ -276,7 +274,6 @@ window.TRANSLATIONS = {
   // ── NEDERLANDS ────────────────────────────────────────────
   nl: {
     nav: { menu:'Menu', activities:'Activiteiten', routes:'Activiteiten', gallery:'Galerij', about:'Over ons', reviews:'Ervaringen', faq:'FAQ', book:'Boeken' },
-    intro: { welcome: 'Welkom bij ASTRAVIA' },
     hero: {
       eyebrow: 'Jouw Toegang tot Avontuur',
       title:   'Het avontuur\nwacht\nop jou.',
@@ -454,7 +451,6 @@ window.TRANSLATIONS = {
   // ── FRANÇAIS (Belgique) ───────────────────────────────────
   fr: {
     nav: { menu:'Menu', activities:'Activités', routes:'Activités', gallery:'Galerie', about:'À propos de nous', reviews:'Avis', faq:'FAQ', book:'Réserver' },
-    intro: { welcome: 'Bienvenue chez ASTRAVIA' },
     hero: {
       eyebrow: 'Votre Accès à l\'Aventure',
       title:   'L\'aventure\nvous\nattend.',

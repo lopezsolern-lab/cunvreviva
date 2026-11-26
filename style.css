@@ -130,60 +130,6 @@ input, textarea, select { font-family: var(--font); }
 .nav__logo svg { color: var(--accent); }
 
 /* ============================
-   INTRO / BIENVENIDA
-   ============================ */
-body.intro-active { overflow: hidden; }
-.intro-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  background: var(--bg);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  cursor: pointer;
-  opacity: 1;
-  visibility: visible;
-  transition: opacity .6s ease, visibility .6s ease;
-}
-.intro-overlay--hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-.intro-overlay__sphere {
-  width: 180px;
-  height: 180px;
-  color: var(--accent);
-  opacity: 0;
-  transform: scale(.85);
-  animation: introSphereIn .7s ease forwards;
-}
-@keyframes introSphereIn { to { opacity: 1; transform: scale(1); } }
-.intro-overlay__welcome {
-  font-family: var(--font);
-  font-size: clamp(1.5rem, 5vw, 2.25rem);
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  color: var(--text);
-  text-align: center;
-  padding: 0 24px;
-  opacity: 0;
-  animation: introTextIn .5s ease .3s forwards;
-  transition: opacity .15s ease;
-}
-.intro-overlay__welcome--swap { opacity: 0; }
-@keyframes introTextIn { to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) {
-  .intro-overlay__sphere, .intro-overlay__welcome {
-    animation: none; opacity: 1; transform: none;
-  }
-  .intro-overlay__welcome--swap { opacity: 1; }
-}
-
-/* ============================
    LOGO — animated orbiting sphere
    ============================ */
 .logo-icon { overflow: visible; }
